@@ -6,8 +6,86 @@
     <title>Document</title>
 </head>
 <body>
-    <nav>
-        <p>Só pra salvar aq no git</p>
+      <nav class="navbar">
+        <ul id="nav-lista">
+            <li><a href="index.html">Início</a></li>
+            <li id="dropdown">Explore
+                <ul class="dropdown-content">
+                    <li><a href="capitalismo.html">Capitalismo</a></li>
+                    <li><a href="socialismo.html">Socialismo</a></li>
+                    <li><a href="comunismo.html">Comunismo</a></li>
+                    <li><a href="anarquismo.html">Anarquismo</a></li>
+                    <li><a href="feudalismo.html">Feudalismo</a></li>
+                </ul>
+            </li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+        </ul>
+        <button class="login">Entrar</button>
     </nav>
+
+    <section class="conteudo">
+        <h1>O mundo é feito de ideias.</h1>
+        <h2><i>Explore as suas.</i></h2>
+        <p>Entenda o passado, conecte perspectivas e descubra as ideias que continuam transformando o presente.</p>
+<!--lembrar de pôr o banner atrás disso tudo, e ver como organizar (sections ou divs) as partes do conteúdo da pag inicial--> 
+        <button class="explorebotao">Explore</button> <!-- botão que desce para a seção da pag que mostra os cards-->
+        <button class="quizbotao">Treinar questões</button> <!-- botão que desce para a seção da pag que mostra o card atrativo pra pag de quizzes-->
+    </section>
+    <section class="cards">
+        <p>ESCOLHA UM PONTO DE PARTIDA</p>
+        <h3>Descubra as principais perspectivas.</h3>
+        <div class="card">
+            <h3>Capitalismo</h3>
+            <p>O capitalismo é um sistema econômico baseado na propriedade privada dos meios de produção e na busca do lucro.</p>
+            <a href="capitalismo.html">Saiba mais</a>
+        </div>
+        <div class="card">
+            <h3>Socialismo</h3>
+            <p>O socialismo é um sistema político e econômico que busca a igualdade social e a propriedade coletiva dos meios de produção.</p>
+            <a href="socialismo.html">Saiba mais</a>
+        </div>
+        <div class="card">
+            <h3>Comunismo</h3>
+            <p>O comunismo é uma ideologia que propõe a eliminação das classes sociais e a propriedade comum dos meios de produção.</p>
+            <a href="comunismo.html">Saiba mais</a>
+        </div>
+        <div class="card">
+            <h3>Anarquismo</h3>
+            <p>O anarquismo é uma filosofia política que defende a ausência de hierarquias e a autogestão das comunidades.</p>
+            <a href="anarquismo.html">Saiba mais</a>
+        </div>
+        <div class="card">
+            <h3>Feudalismo</h3>
+            <p>O feudalismo foi um sistema social e econômico predominante na Idade Média, baseado na relação entre senhores e vassalos.</p>
+            <a href="feudalismo.html">Saiba mais</a>
+        </div>
+    </section>
+    <section class="secaoquizzes">
+        <p>EXERCÍCIOS RÁPIDOS</p>
+        <div class="cardquiz"></div>
+            <p>TESTE SEUS CONHECIMENTOS</p>
+            <h3>Aprenda. Questione. Teste o que ficou.</h3>
+            <p>Descubra o que você já sabe com quizzes e acompanhe cada nova etapa da sua jornada de estudos.</p>
+            
+            <div class="chamaquiz">
+                <h3>Ideias que movem o mundo</h3>
+                <p>Comece pelos conceitos fundamentais.</p>
+                <button class="quizbotao">Explorar Quizzes</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Um espaço para explorar ideias e construir seu próprio olhar.</p>
+        <p>EXPLORE</p>
+        <ul>
+            <li><a href="capitalismo.html">Capitalismo</a></li>
+            <li><a href="socialismo.html">Socialismo</a></li>
+            <li><a href="comunismo.html">Comunismo</a></li>
+            <li><a href="anarquismo.html">Anarquismo</a></li>
+            <li><a href="feudalismo.html">Feudalismo</a></li>
+        </ul>
+        <hr>
+    </footer>
 </body>
 </html>
