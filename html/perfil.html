@@ -3,9 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Perfil - Aiedi Hub</title>
+    <link rel="stylesheet" href="perfil.css">
 </head>
 <body>
-    
+    <!--Cabeçalho-->
+    <header>
+        <div class="logo">aiedi hub</div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Explorar</a>
+            <a href="#">Quizzes</a>
+            <a href="#">Sobre</a>
+        </nav>
+        <a href="#" class="entrar">Entrar ↗</a>
+    </header>
+    <main>
+        <h2>Meu Perfil</h2>
+
+        <!-- Informações do usuário -->
+        <section class="perfil">
+            <div class="icone-usuario">
+                <span>👤</span>
+            </div>
+            <div class="informacoes">
+                <h3 id="nomeUsuario">nome_de_usuario</h3>
+                <p id="emailUsuario">email@gmail.com</p>
+            </div>
+        </section>
+
+         <!-- Estatísticas -->
+        <section class="estatisticas">
+
+            <div class="card">
+                <h3>Quizzes concluídos</h3>
+                <p id="quizzesConcluidos">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Taxa de acertos</h3>
+                <p id="taxaAcertos">0%</p>
+            </div>
+
+            <div class="card">
+                <h3>Maior sequência</h3>
+                <p id="maiorSequencia">0</p>
+            </div>
+
+        </section>
 </body>
 </html>
