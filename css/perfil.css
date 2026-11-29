@@ -167,3 +167,29 @@ footer hr {
     font-size: 11px;
     margin-top: 20px;
 }
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .estatisticas {
+        flex-direction: column;
+    }
+
+    .card {
+        min-height: 90px;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+    }
+}
