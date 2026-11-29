@@ -160,5 +160,43 @@ main > h2 {
 }
 
 /* Rodapé */
+footer {
+    background-color: #858585;
+    color: white;
+    padding: 20px 5% 10px;
+}
 
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    margin-bottom: 18px;
+}
+
+.rodape-logo {
+    max-width: 180px;
+}
+
+.rodape-logo h2 {
+    font-size: 12px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.rodape-logo p {
+    font-size: 6px;
+    line-height: 1.5;
+    max-width: 130px;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #aaa;
+}
+
+.direitos {
+    font-size: 6px;
+    margin-top: 10px;
+}
 
