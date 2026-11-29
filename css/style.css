@@ -1,3 +1,7 @@
-body {
-    background-color: aliceblue;
+:root{
+    --text: #0a171f;
+    --background: #fff7eb;
+    --primary: #003f47;
+    --secondary: #C9D3BA;
+    --accent: #ffbc75;
 }
