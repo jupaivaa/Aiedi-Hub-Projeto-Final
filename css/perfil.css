@@ -133,3 +133,37 @@ main h2 {
     font-size: 14px;
     color: #666;
 }
+
+/* Rodapé */
+footer {
+    background-color: #858585;
+    color: white;
+    padding: 40px 5% 20px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.rodape-conteudo h4 {
+    margin-bottom: 15px;
+    font-size: 12px;
+}
+
+.rodape-conteudo p {
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+}
+
+.direitos {
+    font-size: 11px;
+    margin-top: 20px;
+}
