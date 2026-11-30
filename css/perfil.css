@@ -1,4 +1,4 @@
-/* Configuraç~~oes gerais */
+/* Configurações gerais */
 * {
     margin: 0;
     padding: 0;
@@ -63,8 +63,7 @@ main h2 {
     border-radius: 5px;
     background-color: #f5f5f5;
 
-    padding: 30px;
-    min-height: 130px;
+    padding: 40px 30px; /* Aumentei em cima/baixo para manter a altura */
 
     display: flex;
     align-items: center;
@@ -85,7 +84,7 @@ main h2 {
     color: #666;
 }
 
-/* Estatísticas*/
+/* Estatísticas */
 .estatisticas {
     display: flex;
     justify-content: space-between;
@@ -99,7 +98,7 @@ main h2 {
     background-color: #f5f5f5;
 
     flex: 1;
-    min-height: 110px;
+    padding: 25px 15px; 
 
     display: flex;
     flex-direction: column;
