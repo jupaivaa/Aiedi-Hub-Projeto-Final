@@ -63,3 +63,28 @@ nav a:hover {
 .entrar:hover {
     background-color: var(--accent);
 }
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 55px 30px;
+}
+
+/* INTRODUÇÃO */
+.introducao {
+    margin-bottom: 25px;
+}
+
+.introducao h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--text);
+}
+
+.introducao p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 750px;
+}
