@@ -167,3 +167,29 @@ hr {
 .exemplo p:last-child {
     font-size: 13px;
 }
+/* IMAGENS E FONTES */
+.conteudo img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 3px;
+}
+
+.imagem {
+    width: 100%;
+    max-width: 650px;
+    min-height: 250px;
+    margin: 30px auto;
+
+    background-color: var(--secondary);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--text);
+    font-size: 13px;
+    text-align: center;
+}
