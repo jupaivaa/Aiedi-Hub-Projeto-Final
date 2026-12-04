@@ -123,6 +123,15 @@ main hr {
     margin-bottom: 12px;
 }
 
+img {
+    width: 300px;
+    height: 200px;
+    margin: auto;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
 /* Exemplos */
 
 .exemplos {
