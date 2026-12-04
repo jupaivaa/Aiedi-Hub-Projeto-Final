@@ -202,3 +202,46 @@ hr {
     margin-bottom: 35px;
     font-size: 14px;
 }
+/* CONVITE PARA O QUIZ */
+.convite {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #dedede;
+    border-radius: 8px;
+    padding: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.convite h3 {
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.convite p {
+    font-size: 16px;
+}
+
+.convite > p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: var(--primary);
+}
+
+.convite a {
+    text-decoration: none;
+    color: var(--text);
+    background-color: white;
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.convite a:hover {
+    background-color: var(--accent);
+}
