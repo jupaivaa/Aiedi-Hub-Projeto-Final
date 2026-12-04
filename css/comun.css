@@ -193,3 +193,14 @@ hr {
     font-size: 13px;
     text-align: center;
 }
+/* FINALIZAÇÃO */
+.finalizacao {
+    margin-top: 120px;
+    margin-bottom: 40px;
+}
+
+.finalizacao > p {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 14px;
+}
