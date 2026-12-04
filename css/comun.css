@@ -251,3 +251,52 @@ hr {
 .convite a:hover {
     background-color: var(--accent);
 }
+/* RODAPÉ */
+footer {
+    background-color: #777777;
+    color: white;
+    padding: 45px 6% 20px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.rodape-conteudo h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.rodape-conteudo p {
+    font-size: 12px;
+    max-width: 250px;
+    color: #eeeeee;
+}
+
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.rodape-links h4 {
+    font-size: 12px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.rodape-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.rodape-links a:hover {
+    color: var(--accent);
+}
