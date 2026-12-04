@@ -294,3 +294,28 @@ footer {
 .rodape-links a:hover {
     color: var(--accent);
 }
+/* PARTE INFERIOR DO RODAPÉ */
+.rodape-inferior {
+    border-top: 1px solid #bbbbbb;
+    padding-top: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.direitos,
+.repositorio {
+    font-size: 11px;
+    color: #eeeeee;
+}
+
+.repositorio {
+    text-decoration: none;
+}
+
+.repositorio:hover {
+    color: var(--accent);
+}
