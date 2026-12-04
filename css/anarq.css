@@ -116,3 +116,29 @@ hr {
     border-top: 1px solid var(--secondary);
     margin: 25px 0;
 }
+/* SEÇÕES DE CONTEÚDO */
+.conteudo {
+    margin-top: 55px;
+    margin-bottom: 65px;
+}
+
+.conteudo h2 {
+    font-size: 29px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.conteudo h3 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-top: 30px;
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+.conteudo p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
