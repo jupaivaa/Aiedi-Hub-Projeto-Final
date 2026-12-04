@@ -49,3 +49,19 @@ nav a {
 nav a:hover {
     color: var(--accent);
 }
+/* BOTÃO ENTRAR */
+.entrar {
+    text-decoration: none;
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 7px 18px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.entrar:hover {
+    background-color: var(--accent);
+}
