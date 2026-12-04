@@ -325,3 +325,68 @@ footer {
 .repositorio:hover {
     color: var(--accent);
 }
+/* RESPONSIVIDADE - CELULARES */
+@media (max-width: 650px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    main {
+        padding: 35px 22px;
+    }
+
+    .introducao h1 {
+        font-size: 29px;
+    }
+
+    .conteudo h2 {
+        font-size: 25px;
+    }
+
+    .conteudo h3 {
+        font-size: 20px;
+    }
+
+    .exemplos {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .imagem {
+        min-height: 180px;
+    }
+
+    .convite {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .rodape-inferior {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
