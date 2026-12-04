@@ -144,3 +144,26 @@ hr {
     line-height: 1.7;
     margin-bottom: 12px;
 }
+/* CARACTERÍSTICAS */
+.exemplos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+.exemplo {
+    border-left: 3px solid var(--accent);
+    padding: 10px 12px;
+}
+
+.exemplo p:first-child {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 15px;
+}
+
+.exemplo p:last-child {
+    font-size: 13px;
+}
