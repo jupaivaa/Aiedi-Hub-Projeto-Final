@@ -90,3 +90,25 @@ main {
     line-height: 1.6;
     max-width: 750px;
 }
+/* ÍNDICE */
+.indice {
+    margin: 20px 0;
+}
+
+.indice ol {
+    padding-left: 20px;
+}
+
+.indice li {
+    padding-left: 3px;
+    font-size: 16px;
+}
+
+.indice a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.indice a:hover {
+    color: var(--accent);
+}
