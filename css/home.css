@@ -1,19 +1,19 @@
-/* ==========================================================
-   AiediHub - página inicial (index.html)
-   Mobile-first: base = celular, @media (min-width) = telas maiores
-   ========================================================== */
+
+/* Página inicial */
 
 .topico {
     margin: 0 0 0.5rem;
     font-size: 0.8rem;
-    letter-spacing: 0.1em;
     font-weight: 500;
 }
+
+/* Apresentação */
+
 .conteudo {
     background: var(--primary);
     color: var(--background);
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
 }
 
 .apresentacao {
@@ -64,8 +64,9 @@
     min-height: 8rem;
     margin: 0 1rem 2rem;
     border-radius: 12px;
-    background: linear-gradient(to right, var(--primary), var(--secondary)); /* sem ideia de banner ent vai um fade legal */
 }
+
+/* Cards */
 
 .cards {
     max-width: 1200px;
@@ -97,7 +98,6 @@
     color: var(--text);
     border-radius: 12px;
     padding: 1.75rem;
-    transition: transform 0.3s, opacity 0.6s;
 }
 
 .card h3 {
@@ -122,24 +122,7 @@
     color: var(--text);
 }
 
-.card:hover {
-    transform: translateY(-4px);
-}
-
-
-.card.animavel {
-    opacity: 0;
-    transform: translateY(24px);
-}
-
-.card.animavel.visivel {
-    opacity: 1;
-    transform: none;
-}
-
-.card.animavel.visivel:hover {
-    transform: translateY(-4px);
-}
+/* Quizzes */
 
 .secaoquizzes {
     max-width: 1200px;
@@ -189,7 +172,9 @@
 .chamaquiz p {
     margin: 0 0 1.25rem;
 }
-    /*tela grande*/
+
+/* Telas médias */
+
 @media (min-width: 600px) {
     .botoes a {
         flex: 0 0 auto;
@@ -203,7 +188,6 @@
         grid-column: span 2;
     }
 }
-
 
 @media (min-width: 768px) {
     .apresentacao,
@@ -239,7 +223,6 @@
 
 
 @media (min-width: 900px) {
-
     .conteudo {
         flex-direction: row;
         justify-content: center;
