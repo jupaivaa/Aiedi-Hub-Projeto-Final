@@ -378,3 +378,44 @@ footer hr {
 .repositorio:hover {
     text-decoration: underline;
 }
+
+
+/* Menu responsivo */
+
+/* Desktop */
+.menu-toggle {
+    display: none;
+}
+
+#nav-lista {
+    display: flex;
+}
+
+/* Celular */
+@media (max-width: 767px) {
+    .navbar {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    #nav-lista {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #nav-lista.ativo {
+        display: flex;
+    }
+}
+.menu-toggle {
+    background: transparent;
+    border: 1px solid var(--background);
+    color: var(--text);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
