@@ -1,7 +1,359 @@
-:root{
+/* estilo
+   Mobile-first: o CSS base é o do celular; as @media (min-width)
+   acrescentam regras para telas maiores.
+   Cores e fontes vêm só das variáveis de :root. */
+
+:root {
+    /* Paleta */
     --text: #0a171f;
     --background: #fff7eb;
     --primary: #003f47;
     --secondary: #C9D3BA;
     --accent: #ffbc75;
+    --fonte-titulo: Georgia, "Times New Roman", serif;
+    --fonte-texto: Arial, Helvetica, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fonte-texto);
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2, h3 {
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+}
+
+/* Foco visível para quem navega pelo teclado */
+a:focus,
+button:focus {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Texto só para leitores de tela */
+.sobre {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* ---------- Logo ---------- */
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.75rem;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.logo strong {
+    font-family: var(--fonte-texto);
+    font-weight: 700;
+}
+
+/* ---------- Header / Navbar (celular) ---------- */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--background);
+    border-bottom: 1px solid var(--secondary);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.9rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.logo { order: 1; }
+.login { order: 2; margin-left: auto; }
+.menu-toggle { order: 3; }
+
+/* Menu fechado no celular; a classe "aberto" (JS) mostra */
+#nav-lista {
+    order: 4;
+    flex-basis: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 0;
+}
+
+#nav-lista.aberto {
+    display: flex;
+}
+
+#nav-lista a,
+.dropdown-botao {
+    text-decoration: none;
+    color: var(--text);
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    padding: 0.25rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+#nav-lista a:hover,
+.dropdown-botao:hover {
+    border-bottom-color: var(--accent);
+}
+
+/* Página atual */
+#nav-lista a[aria-current="page"] {
+    font-weight: 700;
+    border-bottom-color: var(--primary);
+}
+
+/* Botão do menu (só aparece no celular) */
+.menu-toggle {
+    background: none;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    border-radius: 8px;
+    font-size: 1.25rem;
+    line-height: 1;
+    padding: 0.4rem 0.7rem;
+    cursor: pointer;
+}
+
+/* Dropdown (celular): escondido; a classe "aberto" mostra */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-botao {
+    background: none;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    cursor: pointer;
+}
+
+.seta {
+    display: inline-block;
+    transition: transform 0.25s;
+}
+
+.dropdown.aberto .seta {
+    transform: rotate(180deg);
+}
+
+.dropdown-conteudo {
+    display: none;
+    list-style: none;
+    margin: 0.5rem 0 0;
+    padding: 0.5rem;
+    background: var(--background);
+    border: 1px solid var(--secondary);
+    border-radius: 12px;
+}
+
+.dropdown.aberto .dropdown-conteudo {
+    display: block;
+}
+
+.dropdown-conteudo a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 0;
+    border-radius: 8px;
+}
+
+.dropdown-conteudo a:hover {
+    background: var(--secondary);
+}
+
+/* Botão Entrar */
+.login {
+    text-decoration: none;
+    background: var(--primary);
+    color: var(--background);
+    padding: 0.5rem 1.1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background 0.25s, color 0.25s;
+}
+
+.login:hover {
+    background: var(--accent);
+    color: var(--text);
+}
+
+
+.explorebotao,.quizbotao {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+    transition: background 0.25s, color 0.25s, transform 0.25s;
+}
+
+.explorebotao {
+    background: var(--accent);
+    color: var(--text);
+}
+
+.quizbotao {
+    background: var(--secondary);
+    color: var(--text);
+}
+
+.explorebotao:hover,.quizbotao:hover {
+    transform: translateY(-2px);
+}
+
+footer {
+    background: var(--text);
+    color: var(--background);
+    padding: 3rem 0 2rem;
+}
+
+.rodape-topo,.rodape-base {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.rodape-topo {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.rodape-info p {
+    margin: 0 0 0.75rem;
+    max-width: 16rem;
+    font-size: 0.9rem;
+}
+
+.rodape-info .logo {
+    display: block;
+    font-size: 2rem;
+    max-width: none;
+}
+
+.rodape-titulo {
+    margin: 0 0 0.5rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    color: var(--secondary);
+}
+
+.rodape-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 0.9rem;
+}
+
+.rodape-links a,.rodape-base a {
+    text-decoration: none;
+    color: var(--background);
+}
+
+.rodape-links a:hover,
+.rodape-base a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+footer hr {
+    max-width: 1200px;
+    margin: 2rem auto 1.25rem;
+    border: 0;
+    border-top: 1px solid var(--secondary);
+}
+
+.rodape-base {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+}
+
+.rodape-base p {
+    margin: 0;
+}
+
+/* as telas grande*/
+
+@media (min-width: 600px) {
+    .rodape-topo {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .rodape-base {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.5rem 2rem;
+    }
+
+    .rodape-base a {
+        margin-left: auto;
+    }
+}
+
+
+@media (min-width: 800px) {             /* em 800px o menu é aberto sempre, em linha, centralizado */
+    .navbar {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        padding: 0.9rem 2rem;
+    }
+
+  
+    .logo, #nav-lista, .login { order: 0; margin-left: 0; }
+    .login { justify-self: end; }                 /* isso aq desfaz a ordem do celular: logo | menu | entrar */
+    .menu-toggle { display: none; }
+
+    #nav-lista {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 0;
+    }
+    .dropdown-conteudo {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        min-width: 12rem;
+        margin: 0.5rem 0 0;
+        box-shadow: 0 8px 24px var(--secondary);
+    }
+
+    .rodape-topo,.rodape-base {
+        padding: 0 2rem;
+    }
 }
