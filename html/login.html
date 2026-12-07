@@ -1,53 +1,82 @@
-
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login e Cadastro - Aiedi Hub</title>
+    <title>Login e Cadastro | AiediHub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/login.css">
 </head>
 
 <body>
 
     <header>
-        <nav>
-            <p class="logo">Aiedi Hub</p>
-            <a class="voltarbotao" href="index.html">Voltar para a página inicial</a>
+        <nav class="navbar">
+            <a href="index.html" class="logo">aiedi <strong>hub</strong></a>
+
+            <button type="button" class="botao-menu" id="menu-toggle">☰ Menu</button>
+
+            <ul id="nav-lista">
+                <li><a href="index.html">Início</a></li>
+
+                <li class="dropdown" id="dropdown">
+                    <button type="button" class="dropdown-botao" id="dropdown-botao">
+                        Explorar <span class="seta">↓</span>
+                    </button>
+                    <ul class="dropdown-conteudo" id="menu-explorar">
+                        <li><a href="capitalismo.html">Capitalismo</a></li>
+                        <li><a href="socialismo.html">Socialismo</a></li>
+                        <li><a href="comunismo.html">Comunismo</a></li>
+                        <li><a href="anarquismo.html">Anarquismo</a></li>
+                        <li><a href="feudalismo.html">Feudalismo</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="quizzes.html">Quizzes</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+
+            <a href="login.html" class="login" aria-current="page">Entrar ↗</a>
         </nav>
     </header>
 
     <main>
 
-        <h1 id="tituloprincipal">Entre na sua conta</h1>
+        <h1>Acesse o Aiedi Hub</h1>
 
-        <section id="login" class="logincontainer">
+        <section id="login" class="cartao">
 
-            <p>Que bom ter você de volta!</p>
+            <h2>Que bom ter você de volta!</h2>
             <p>Estamos felizes em te ter novamente!</p>
 
-            <form action="#" method="post">
+            <form action="#" method="post" id="form-login" novalidate>
 
                 <label for="email-login">E-mail</label>
                 <input type="email" id="email-login" name="email" placeholder="Digite seu e-mail" required>
+                <span class="erro" id="erro-email-login"></span>
 
                 <label for="senha-login">Senha</label>
-                <input type="password" id="senha-login" name="senha" placeholder="Digite sua senha" required>
+                <input type="password" id="senha-login" name="senha" placeholder="Digite sua senha" required minlength="8">
+                <span class="erro" id="erro-senha-login"></span>
 
-                <button type="submit">Entrar</button>
+                <div class="acoes">
+                    <button type="submit" class="botao-cheio">Entrar</button>
+                </div>
 
-                <p>Ainda não tem uma conta? <a href="#cadastro">Criar conta</a></p>
-
+                <p class="sucesso" id="sucesso-login"></p>
             </form>
+
+            <p>Ainda não tem uma conta? <a href="#cadastro" id="ir-cadastro">Criar conta</a></p>
         </section>
 
-        <section id="cadastro" class="cadastrocontainer">
+        <section id="cadastro" class="cartao escondido">
 
-            <form action="#" method="post">
+            <form action="#" method="post" id="form-cadastro" novalidate>
 
-                <!-- a primeira "etapa" do cadastro aq -->
-                <div id="etapa1" class="etapa">
-
+                <div id="etapa1">
+                    <p class="numero-etapa">Etapa 1 de 2</p>
                     <h2>Crie sua conta</h2>
                     <p>Vamos começar com suas informações!</p>
 
@@ -55,32 +84,33 @@
                         <legend>Informações da conta</legend>
 
                         <label for="usuario">Nome de usuário</label>
-                        <input type="text" id="usuario" name="usuario" placeholder="Ex: CiroIncrivel4002" required minlength="3">
+                        <input type="text" id="usuario" name="usuario" placeholder="Ex: CiroIncrivel4002" required minlength="3" maxlength="20">
+                        <span class="erro" id="erro-usuario"></span>
 
                         <label for="email-cadastro">E-mail</label>
                         <input type="email" id="email-cadastro" name="email" placeholder="Digite seu e-mail" required>
+                        <span class="erro" id="erro-email-cadastro"></span>
 
-                        <label for="telefone">Telefone</label>
-                        <input type="tel" id="telefone" name="telefone" placeholder="(84) 99999-9999">
+                        <label for="telefone">Telefone (opcional)</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(84) 99999-9999" pattern="\(?[0-9]{2}\)?\s?[0-9]{4,5}-?[0-9]{4}" title="Digite o telefone com DDD, por exemplo (84) 99999-9999">
+                        <span class="erro" id="erro-telefone"></span>
 
                         <label for="senha-cadastro">Senha</label>
                         <input type="password" id="senha-cadastro" name="senha" placeholder="Crie uma senha" required minlength="8">
+                        <span class="erro" id="erro-senha-cadastro"></span>
 
                         <label for="confirmar-senha">Confirmar senha</label>
-                        <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Digite sua senha novamente" required>
-
+                        <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Digite sua senha novamente" required minlength="8">
+                        <span class="erro" id="erro-confirmar-senha"></span>
                     </fieldset>
 
-                    <button type="button" id="proxima-etapa">Continuar</button>
-
-                    <p>Já possui uma conta? <a href="#login">Entrar</a></p>
-
+                    <div class="acoes">
+                        <button type="button" id="proxima-etapa" class="botao-cheio">Continuar</button>
+                    </div>
                 </div>
 
-
-                <!-- a segunda "etapa" do cadastro aq -->
-                <div id="etapa2" class="etapa">
-
+                <div id="etapa2" class="escondido">
+                    <p class="numero-etapa">Etapa 2 de 2</p>
                     <h2>Conte um pouco sobre você!</h2>
 
                     <fieldset>
@@ -95,21 +125,83 @@
                             <option value="superior">Ensino superior</option>
                             <option value="outro">Outro</option>
                         </select>
+                        <span class="erro" id="erro-escolaridade"></span>
 
                         <label for="objetivo">O que você espera aprender no Aiedi Hub?</label>
-                        <textarea id="objetivo" name="objetivo" placeholder="Conte um pouco sobre seus objetivos..." required></textarea>
-
+                        <textarea id="objetivo" name="objetivo" placeholder="Conte um pouco sobre seus objetivos..." required minlength="10" maxlength="300"></textarea>
+                        <span class="erro" id="erro-objetivo"></span>
                     </fieldset>
 
-                    <button type="button" id="voltar-etapa">Voltar</button>
-                    <button type="submit">Criar conta</button>
+                    <fieldset>
+                        <legend>Preferência de estudo</legend>
 
+                        <div class="opcao">
+                            <input type="radio" id="pref-textos" name="preferencia" value="textos" required>
+                            <label for="pref-textos">Ler os textos</label>
+                        </div>
+
+                        <div class="opcao">
+                            <input type="radio" id="pref-quizzes" name="preferencia" value="quizzes">
+                            <label for="pref-quizzes">Fazer quizzes</label>
+                        </div>
+
+                        <div class="opcao">
+                            <input type="radio" id="pref-ambos" name="preferencia" value="ambos">
+                            <label for="pref-ambos">Um pouco de cada</label>
+                        </div>
+
+                        <span class="erro" id="erro-preferencia"></span>
+                    </fieldset>
+
+                    <div class="acoes">
+                        <button type="button" id="voltar-etapa">Voltar</button>
+                        <button type="reset" id="limpar-cadastro">Limpar</button>
+                        <button type="submit" class="botao-cheio">Criar conta</button>
+                    </div>
+
+                    <p class="sucesso" id="sucesso-cadastro"></p>
                 </div>
+
             </form>
+
+            <p>Já possui uma conta? <a href="#login" id="ir-login">Entre aqui</a></p>
         </section>
+
     </main>
 
-    <script src="js/login.js"></script>
+
+    <footer>
+
+        <div class="rodape-topo">
+            <div class="rodape-info">
+                <p class="logo">aiedi <strong>hub</strong></p>
+                <p>Um espaço para explorar ideias
+                    e construir seu próprio olhar.</p>
+            </div>
+
+            <div class="rodape-links">
+                <p class="rodape-titulo">EXPLORE</p>
+                <ul>
+                    <li><a href="capitalismo.html">Capitalismo</a></li>
+                    <li><a href="socialismo.html">Socialismo</a></li>
+                    <li><a href="comunismo.html">Comunismo</a></li>
+                    <li><a href="anarquismo.html">Anarquismo</a></li>
+                    <li><a href="feudalismo.html">Feudalismo</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="rodape-base">
+            <p>© 2026 AiediHub</p>
+            <p>Um projeto de Autoria Web.</p>
+            <a href="https://github.com/jupaivaa/Aiedi-Hub-Projeto-Final" target="_blank">Acessar repositório do projeto no GitHub ↗</a>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/login.js"></script>
 
 </body>
 </html>

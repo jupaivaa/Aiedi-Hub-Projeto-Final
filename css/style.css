@@ -1,9 +1,20 @@
+/* ==========================================================
+   AiediHub - estilos globais (todas as páginas)
+   Mobile-first: o CSS base é o do celular; as @media (min-width)
+   acrescentam regras para telas maiores.
+   Cores e fontes vêm só das variáveis de :root.
+   ========================================================== */
+
 :root {
+    /* Paleta */
     --text: #0a171f;
     --background: #fff7eb;
     --primary: #003f47;
     --secondary: #C9D3BA;
     --accent: #ffbc75;
+    --erro: #8c1d18; /* mensagens de erro dos formulários */
+
+    /* Tipografia (fontes que já vêm no computador) */
     --fonte-titulo: Georgia, "Times New Roman", serif;
     --fonte-texto: Arial, Helvetica, sans-serif;
 }
@@ -36,21 +47,15 @@ a {
     color: inherit;
 }
 
-a:focus,
-button:focus {
-    outline: 3px solid var(--accent);
-    outline-offset: 3px;
-}
-
-.sobre {
+/* Texto só para leitores de tela */
+.texto-oculto {
     position: absolute;
     width: 1px;
     height: 1px;
     overflow: hidden;
-    white-space: nowrap;
 }
 
-
+/* ---------- Logo ---------- */
 .logo {
     font-family: var(--fonte-titulo);
     font-size: 1.75rem;
@@ -63,11 +68,8 @@ button:focus {
     font-weight: 700;
 }
 
-
-
+/* ---------- Header / Navbar (celular) ---------- */
 header {
-    position: sticky;
-    top: 0;
     background: var(--background);
     border-bottom: 1px solid var(--secondary);
 }
@@ -83,19 +85,11 @@ header {
     gap: 0.75rem;
 }
 
-.logo {
-    order: 1;
-}
+.logo { order: 1; }
+.login { order: 2; margin-left: auto; }
+.botao-menu { order: 3; }
 
-.login {
-    order: 2;
-    margin-left: auto;
-}
-
-.menu-toggle {
-    order: 3;
-}
-
+/* Menu fechado no celular; a classe "aberto" (JS) mostra */
 #nav-lista {
     order: 4;
     flex-basis: 100%;
@@ -119,44 +113,49 @@ header {
     font-family: var(--fonte-texto);
     font-size: 1rem;
     padding: 0.25rem 0;
+    border: none;
     border-bottom: 2px solid transparent;
 }
 
 #nav-lista a:hover,
 .dropdown-botao:hover {
-    border-bottom-color: var(--accent);
+    border-bottom: 2px solid var(--accent);
 }
 
+/* Página atual */
 #nav-lista a[aria-current="page"] {
     font-weight: 700;
-    border-bottom-color: var(--primary);
+    border-bottom: 2px solid var(--primary);
 }
 
-
-.menu-toggle {
+/* Botão do menu (só aparece no celular) */
+.botao-menu {
     background: none;
     border: 2px solid var(--primary);
     color: var(--primary);
     border-radius: 8px;
     font-size: 1.25rem;
+    line-height: 1;
     padding: 0.4rem 0.7rem;
-    cursor: pointer;
 }
 
-
-
+/* Dropdown (celular): escondido; a classe "aberto" mostra */
 .dropdown {
     position: relative;
 }
 
 .dropdown-botao {
     background: none;
-    border-top: 0;
-    border-left: 0;
-    border-right: 0;
-    cursor: pointer;
 }
 
+.seta {
+    display: inline-block;
+    transition: transform 0.25s;
+}
+
+.dropdown.aberto .seta {
+    transform: rotate(180deg);
+}
 
 .dropdown-conteudo {
     display: none;
@@ -183,6 +182,7 @@ header {
     background: var(--secondary);
 }
 
+/* Botão Entrar */
 .login {
     text-decoration: none;
     background: var(--primary);
@@ -190,6 +190,7 @@ header {
     padding: 0.5rem 1.1rem;
     border-radius: 8px;
     font-weight: 500;
+    transition: background 0.25s, color 0.25s;
 }
 
 .login:hover {
@@ -197,8 +198,7 @@ header {
     color: var(--text);
 }
 
-/* Botões */
-
+/* ---------- Botões ---------- */
 .explorebotao,
 .quizbotao {
     display: inline-block;
@@ -206,6 +206,7 @@ header {
     font-weight: 500;
     padding: 0.7rem 1.4rem;
     border-radius: 8px;
+    transition: background 0.25s, color 0.25s, transform 0.25s;
 }
 
 .explorebotao {
@@ -223,8 +224,7 @@ header {
     transform: translateY(-2px);
 }
 
-/* Rodapé */
-
+/* ---------- Rodapé (celular: tudo em coluna) ---------- */
 footer {
     background: var(--text);
     color: var(--background);
@@ -259,6 +259,7 @@ footer {
 .rodape-titulo {
     margin: 0 0 0.5rem;
     font-size: 0.8rem;
+    letter-spacing: 0.1em;
     color: var(--secondary);
 }
 
@@ -299,8 +300,11 @@ footer hr {
     margin: 0;
 }
 
-/* Telas médias */
+/* ==========================================================
+   Telas maiores
+   ========================================================== */
 
+/* A partir de 600px: rodapé em linha */
 @media (min-width: 600px) {
     .rodape-topo {
         flex-direction: row;
@@ -318,8 +322,7 @@ footer hr {
     }
 }
 
-/* Telas grandes */
-
+/* A partir de 800px: menu aberto sempre, em linha, centralizado */
 @media (min-width: 800px) {
     .navbar {
         display: grid;
@@ -327,20 +330,10 @@ footer hr {
         padding: 0.9rem 2rem;
     }
 
-    .logo,
-    #nav-lista,
-    .login {
-        order: 0;
-        margin-left: 0;
-    }
-
-    .login {
-        justify-self: end;
-    }
-
-    .menu-toggle {
-        display: none;
-    }
+    /* desfaz a ordem do celular: logo | menu | entrar */
+    .logo, #nav-lista, .login { order: 0; margin-left: 0; }
+    .login { justify-self: end; }
+    .botao-menu { display: none; }
 
     #nav-lista {
         display: flex;
@@ -350,6 +343,7 @@ footer hr {
         padding: 0;
     }
 
+    /* Dropdown flutua sobre a página (position: absolute) */
     .dropdown-conteudo {
         position: absolute;
         top: 100%;
@@ -362,4 +356,11 @@ footer hr {
     .rodape-base {
         padding: 0 2rem;
     }
+}
+
+/* Página atual dentro do dropdown (aria-current="page") */
+#nav-lista .dropdown-conteudo a[aria-current="page"] {
+    font-weight: 700;
+    border-bottom: 0;
+    background: var(--secondary);
 }

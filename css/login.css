@@ -1,13 +1,10 @@
-/* ==========================================================
-   AiediHub - login e cadastro (login.html)
-   Mobile-first: base = celular (campos em uma coluna),
-   @media (min-width) = telas maiores
-   ========================================================== */
+/* login e cadastro (login.html) - mobile first */
 
 main {
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem 1rem 3rem;
+    overflow: hidden;
 }
 
 main h1 {
@@ -17,52 +14,19 @@ main h1 {
     margin-bottom: 2rem;
 }
 
-/* ---------- Deslize entre os dois cards ---------- */
-/* O palco esconde o que passa da largura; o trilho carrega os 2 cards lado a lado */
-.palco {
-    overflow: hidden;
-}
-
-.trilho {
-    display: flex;
-    position: relative;
-    left: 0;
-    transition: left 0.6s;
-}
-
-/* A classe é colocada pelo JS: o trilho anda 100% para a esquerda */
-.trilho.mostrar-cadastro {
-    left: -100%;
-}
-
-.logincontainer,
-.cadastrocontainer {
-    flex: 0 0 100%;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-}
-
-/* Card que está fora da tela não recebe foco do teclado */
-.inativo {
-    display: none;
-}
-
+/* card (login e cadastro) */
 .cartao {
-    width: 100%;
-    max-width: 26rem;
+    max-width: 36rem;
+    margin: 0 auto;
     background: var(--secondary);
     color: var(--text);
     border-radius: 12px;
-    padding: 1.75rem;
-}
-
-.cadastrocontainer .cartao {
-    max-width: 30rem;
+    padding: 1.5rem;
+    font-size: 1.1rem;
 }
 
 .cartao h2 {
-    font-size: 1.5rem;
+    font-size: 1.75rem;
     color: var(--primary);
     margin-bottom: 0.5rem;
 }
@@ -81,28 +45,46 @@ main h1 {
 
 .numero-etapa {
     text-align: right;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
 }
 
-.etapa {
+/* a classe escondido é trocada pelo JS */
+.escondido {
     display: none;
 }
 
-.etapa.ativa {
-    display: block;
-    animation: aparecer 0.5s;
+/* animação: o card que aparece desliza para o lugar */
+#login {
+    animation: entrar-esquerda 0.5s;
 }
 
-@keyframes aparecer {
-    from {
+#cadastro {
+    animation: entrar-direita 0.5s;
+}
+
+@keyframes entrar-esquerda {
+    0% {
         opacity: 0;
+        transform: translateX(-100px);
     }
-    to {
+    100% {
         opacity: 1;
+        transform: translateX(0);
     }
 }
 
+@keyframes entrar-direita {
+    0% {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
 
+/* formulário */
 fieldset {
     border: 1px solid var(--primary);
     border-radius: 12px;
@@ -128,7 +110,7 @@ textarea {
     display: block;
     width: 100%;
     margin-top: 0.35rem;
-    padding: 0.6rem 0.75rem;
+    padding: 0.7rem 0.75rem;
     font-family: var(--fonte-texto);
     font-size: 1rem;
     color: var(--text);
@@ -141,13 +123,11 @@ textarea {
     min-height: 6rem;
 }
 
-
 input:invalid,
 select:invalid,
 textarea:invalid {
     border-color: var(--accent);
 }
-
 
 input:hover,
 select:hover,
@@ -162,13 +142,14 @@ textarea:focus {
     outline: 3px solid var(--accent);
 }
 
+/* classe colocada pelo JS quando o campo tem erro (fica por último para valer) */
 input.invalido,
 select.invalido,
 textarea.invalido {
     border-color: var(--erro);
 }
 
-
+/* radio */
 .opcao {
     display: flex;
     align-items: center;
@@ -186,11 +167,11 @@ textarea.invalido {
     font-weight: 400;
 }
 
-
+/* mensagens */
 .erro {
     display: block;
     margin-top: 0.25rem;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     font-weight: 700;
     color: var(--erro);
 }
@@ -200,6 +181,7 @@ textarea.invalido {
     color: var(--primary);
 }
 
+/* botões */
 .acoes {
     display: flex;
     flex-wrap: wrap;
@@ -212,7 +194,7 @@ textarea.invalido {
 }
 
 .cartao button {
-    padding: 0.7rem 1.4rem;
+    padding: 0.8rem 1.4rem;
     font-family: var(--fonte-texto);
     font-size: 1rem;
     color: var(--text);
@@ -220,6 +202,7 @@ textarea.invalido {
     border: 2px solid var(--primary);
     border-radius: 8px;
     cursor: pointer;
+
 }
 
 .cartao button:hover {
@@ -241,6 +224,7 @@ textarea.invalido {
     border-color: var(--accent);
 }
 
+/* telas maiores: card mais largo e com mais espaço */
 @media (min-width: 768px) {
     main {
         padding: 3rem 2rem 4rem;
@@ -249,14 +233,8 @@ textarea.invalido {
     main h1 {
         font-size: 2.5rem;
     }
-}
 
-@media (min-width: 900px) {
-    .logincontainer {
-        justify-content: flex-start;
-    }
-
-    .cadastrocontainer {
-        justify-content: flex-end;
+    .cartao {
+        padding: 2.5rem;
     }
 }
