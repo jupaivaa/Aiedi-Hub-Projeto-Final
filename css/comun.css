@@ -1,146 +1,46 @@
 /* =================================
-   PALETA DE CORES
-================================= */
-
-:root {
-    --text: #0a171f;
-    --background: #fff7eb;
-    --primary: #003f47;
-    --secondary: #C9D3BA;
-    --accent: #ffbc75;
-}
-
-/* CONFIGURAÇÕES GERAIS */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-html,
-body {
-    width: 100%;
-    min-height: 100%;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: var(--background);
-    color: var(--text);
-    line-height: 1.6;
-
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
-/* =================================
-   CABEÇALHO
-================================= */
-
-header {
-    width: 100%;
-    min-height: 65px;
-    background-color: var(--background);
-    color: var(--text);
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 10px 6%;
-}
-
-.logo {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    color: var(--primary);
-    letter-spacing: 1px;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--text);
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-nav a:hover {
-    color: var(--primary);
-}
-
-/* BOTÃO ENTRAR */
-
-.entrar {
-    text-decoration: none;
-    background-color: var(--primary);
-    color: white;
-
-    padding: 7px 18px;
-    border-radius: 8px;
-
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-.entrar:hover {
-    background-color: var(--accent);
-    color: var(--text);
-}
-
-/* =================================
    CONTEÚDO PRINCIPAL
 ================================= */
 
 main {
     width: 100%;
-    max-width: 900px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 55px 30px;
-
-    flex: 1;
+    padding: 3rem 1.5rem;
 }
 
 /* INTRODUÇÃO */
 
 .introducao {
-    margin-bottom: 25px;
+    margin-bottom: 2rem;
 }
 
 .introducao h1 {
-    font-size: 36px;
-    font-weight: 600;
-    margin-bottom: 12px;
+    font-size: 2.5rem;
     color: var(--primary);
+    margin-bottom: 1rem;
 }
 
 .introducao p {
-    font-size: 14px;
-    line-height: 1.6;
     max-width: 750px;
+    font-size: 1rem;
 }
 
 /* ÍNDICE */
 
 .indice {
-    margin: 20px 0;
+    background-color: var(--secondary);
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+    margin: 2rem 0;
 }
 
 .indice ol {
-    padding-left: 20px;
+    padding-left: 1.5rem;
 }
 
 .indice li {
-    padding-left: 3px;
-    font-size: 16px;
+    margin: 0.4rem 0;
 }
 
 .indice a {
@@ -149,45 +49,33 @@ main {
 }
 
 .indice a:hover {
-    color: var(--accent);
+    color: var(--text);
+    text-decoration: underline;
 }
 
 /* LINHA DIVISÓRIA */
 
-hr {
+main hr {
     border: none;
     border-top: 1px solid var(--secondary);
-    margin: 25px 0;
+    margin: 2rem 0;
 }
 
-/* =================================
-   SEÇÕES DE CONTEÚDO
-================================= */
+/* SEÇÕES DE CONTEÚDO */
 
 .conteudo {
-    margin-top: 55px;
-    margin-bottom: 65px;
+    margin: 4rem 0;
 }
 
-.conteudo h2 {
-    font-size: 29px;
-    font-weight: 500;
-    margin-bottom: 15px;
+.conteudo h2,
+.resumo h2 {
+    font-size: 2rem;
     color: var(--primary);
-}
-
-.conteudo h3 {
-    font-size: 23px;
-    font-weight: 500;
-    margin-top: 30px;
-    margin-bottom: 12px;
-    color: var(--primary);
+    margin-bottom: 1rem;
 }
 
 .conteudo p {
-    font-size: 14px;
-    line-height: 1.7;
-    margin-bottom: 12px;
+    margin-bottom: 1rem;
 }
 
 /* CARACTERÍSTICAS */
@@ -195,56 +83,26 @@ hr {
 .exemplos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    margin-top: 30px;
-    margin-bottom: 25px;
+    gap: 1.2rem;
+    margin-top: 2rem;
 }
 
 .exemplo {
     background-color: var(--secondary);
-    border-left: 3px solid var(--accent);
-    padding: 15px;
+    border-left: 4px solid var(--accent);
+    padding: 1.2rem;
     border-radius: 6px;
 }
 
 .exemplo p:first-child {
     font-weight: bold;
     color: var(--primary);
-    font-size: 15px;
+    margin-bottom: 0.5rem;
 }
 
 .exemplo p:last-child {
-    font-size: 13px;
-}
-
-/* =================================
-   IMAGENS E FONTES
-================================= */
-
-.conteudo img {
-    display: block;
-    width: 100%;
-    max-width: 650px;
-    height: auto;
-    margin: 30px auto;
-    border-radius: 3px;
-}
-
-.imagem {
-    width: 100%;
-    max-width: 650px;
-    min-height: 250px;
-    margin: 30px auto;
-
-    background-color: var(--secondary);
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    color: var(--text);
-    font-size: 13px;
-    text-align: center;
+    font-size: 0.9rem;
+    margin-bottom: 0;
 }
 
 /* =================================
@@ -252,33 +110,31 @@ hr {
 ================================= */
 
 .resumo {
-    width: 100%;
-    padding: 30px 0;
-    margin: 30px auto;
+    margin: 4rem 0;
+    overflow-x: auto;
 }
 
 .resumo h2 {
     text-align: center;
-    margin-bottom: 25px;
-    color: var(--primary);
+    margin-bottom: 1.5rem;
 }
 
 .resumo table {
     width: 100%;
+    min-width: 550px;
     border-collapse: collapse;
-    background-color: var(--background);
 }
 
 .resumo th,
 .resumo td {
     border: 1px solid var(--secondary);
-    padding: 15px;
+    padding: 1rem;
     text-align: left;
 }
 
 .resumo th {
     background-color: var(--primary);
-    color: white;
+    color: var(--background);
 }
 
 .resumo tr:nth-child(even) {
@@ -286,51 +142,41 @@ hr {
 }
 
 /* =================================
-   FINALIZAÇÃO
+   CONVITE PARA O QUIZ
 ================================= */
 
 .finalizacao {
-    margin-top: 120px;
-    margin-bottom: 40px;
+    margin: 5rem 0 2rem;
 }
-
-.finalizacao > p {
-    text-align: center;
-    margin-bottom: 35px;
-    font-size: 14px;
-}
-
-/* CONVITE PARA O QUIZ */
 
 .convite {
-    max-width: 600px;
+    max-width: 700px;
     margin: 0 auto;
-
+    padding: 2rem;
     background-color: var(--secondary);
     border-radius: 8px;
-
-    padding: 25px;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 15px;
+    gap: 1rem;
     flex-wrap: wrap;
 }
 
 .convite h3 {
-    font-size: 21px;
-    font-weight: 500;
+    font-family: var(--fonte-titulo);
+    font-size: 1.5rem;
     color: var(--primary);
+    margin-bottom: 0.3rem;
 }
 
 .convite p {
-    font-size: 16px;
+    margin: 0;
 }
 
 .convite > p {
-    font-family: Georgia, serif;
-    font-size: 20px;
+    font-family: var(--fonte-titulo);
+    font-size: 1.3rem;
     color: var(--primary);
 }
 
@@ -338,183 +184,40 @@ hr {
     text-decoration: none;
     color: var(--text);
     background-color: var(--accent);
-
-    padding: 7px 13px;
+    padding: 0.6rem 1rem;
     border-radius: 5px;
-
-    font-size: 15px;
     transition: 0.3s;
 }
 
 .convite a:hover {
     background-color: var(--primary);
-    color: white;
+    color: var(--background);
 }
 
 /* =================================
-   RODAPÉ
+   RESPONSIVIDADE
 ================================= */
 
-footer {
-    width: 100%;
-    background-color: var(--primary);
-    color: white;
-
-    padding: 45px 6% 20px;
-
-    margin-top: auto;
-    flex-shrink: 0;
-    display: block;
-}
-
-/* CONTEÚDO DO RODAPÉ */
-
-.rodape-conteudo {
-    display: flex;
-    justify-content: space-between;
-    gap: 30px;
-    padding-bottom: 35px;
-}
-
-.rodape-conteudo h2 {
-    font-family: Georgia, serif;
-    font-size: 27px;
-    font-weight: normal;
-    margin-bottom: 12px;
-    color: white;
-}
-
-.rodape-conteudo p {
-    font-size: 12px;
-    max-width: 250px;
-    color: #eeeeee;
-}
-
-.rodape-links {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-.rodape-links h4 {
-    font-size: 12px;
-    font-weight: normal;
-    margin-bottom: 8px;
-    color: var(--accent);
-}
-
-.rodape-links a {
-    text-decoration: none;
-    color: white;
-    font-size: 12px;
-    transition: 0.3s;
-}
-
-.rodape-links a:hover {
-    color: var(--accent);
-}
-
-/* PARTE INFERIOR DO RODAPÉ */
-
-.rodape-inferior {
-    border-top: 1px solid #8ba4a1;
-    padding-top: 20px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.direitos,
-.repositorio {
-    font-size: 11px;
-    color: #eeeeee;
-}
-
-.repositorio {
-    text-decoration: none;
-}
-
-.repositorio:hover {
-    color: var(--accent);
-}
-
-/* =================================
-   RESPONSIVIDADE - CELULARES
-================================= */
-
-@media (max-width: 650px) {
-
-    header {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-        padding: 15px;
-    }
-
-    .logo {
-        width: 100%;
-        text-align: center;
-    }
-
-    nav {
-        gap: 12px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-
+@media (max-width: 700px) {
     main {
-        padding: 35px 22px;
+        padding: 2rem 1rem;
     }
 
     .introducao h1 {
-        font-size: 29px;
+        font-size: 2rem;
     }
 
-    .conteudo h2 {
-        font-size: 25px;
-    }
-
-    .conteudo h3 {
-        font-size: 20px;
+    .conteudo h2,
+    .resumo h2 {
+        font-size: 1.6rem;
     }
 
     .exemplos {
         grid-template-columns: 1fr;
-        gap: 10px;
-    }
-
-    .imagem {
-        min-height: 180px;
-    }
-
-    .resumo {
-        padding: 20px 0;
-        overflow-x: auto;
-    }
-
-    .resumo table {
-        min-width: 500px;
     }
 
     .convite {
-        justify-content: center;
+        flex-direction: column;
         text-align: center;
-    }
-
-    .rodape-conteudo {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-    .rodape-inferior {
-        flex-direction: column;
-        align-items: flex-start;
     }
 }

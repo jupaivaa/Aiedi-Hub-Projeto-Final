@@ -4,43 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Feudalismo - Aiedi Hub</title>
-    <link rel="stylesheet" href="../css/feudalismo.css">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/feudalismo.css">
 </head>
 <body>
     <!-- Cabeçalho -->
    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">Aiedi <strong>Hub</strong></a>
+    <nav class="navbar">
+        <a href="../index.html" class="logo">Aiedi <strong>Hub</strong></a>
 
-            <button type="button" class="menu-toggle" id="menu-toggle">
-                ☰ Menu
-            </button>
+        <button type="button" class="botao-menu" id="menu-toggle">
+            ☰ Menu
+        </button>
 
-            <ul id="nav-lista">
-                <li><a href="index.html" aria-current="page">Início</a></li>
+        <ul id="nav-lista">
+            <li><a href="../index.html">Início</a></li>
 
-                <li class="dropdown" id="dropdown">
-                    <button type="button" class="dropdown-botao" id="dropdown-botao">
-                        Explorar ↓
-                    </button>
+            <li class="dropdown" id="dropdown">
+                <button type="button" class="dropdown-botao" id="dropdown-botao">
+                    Explorar <span class="seta">↓</span>
+                </button>
 
-                    <ul class="dropdown-conteudo" id="menu-explorar">
-                        <li><a href="capitalismo.html">Capitalismo</a></li>
-                        <li><a href="socialismo.html">Socialismo</a></li>
-                        <li><a href="comun.html">Comunismo</a></li>
-                        <li><a href="anarq.html">Anarquismo</a></li>
-                        <li><a href="feudalismo.html">Feudalismo</a></li>
-                    </ul>
-                </li>
+                <ul class="dropdown-conteudo">
+                    <li><a href="capitalismo.html">Capitalismo</a></li>
+                    <li><a href="socialismo.html">Socialismo</a></li>
+                    <li><a href="comun.html">Comunismo</a></li>
+                    <li><a href="anarq.html">Anarquismo</a></li>
+                    <li><a href="feudalismo.html" aria-current="page">Feudalismo</a></li>
+                </ul>
+            </li>
 
-                <li><a href="quizzes.html">Quizzes</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-            </ul>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+        </ul>
 
-            <a href="login.html" class="login">Entrar ↗</a>
-        </nav>
-    </header>
+        <a href="login.html" class="login">Entrar ↗</a>
+    </nav>
+</header>
 
      <!-- Conteúdo Principal -->
     <main>
@@ -53,15 +53,15 @@
         </section>
     
         <!--Índice-->
-        <section class="indice">
-            <ol>
-                <li><a href="#"></a>Contexto geral e origem</li>
-                <li><a href="#"></a>Características</li>
-                <li><a href="#"></a>Organização social</li>
-                <li><a href="#"></a>Economia feudal</li>
-                <li><a href="#"></a>Crise e fim do feudalismo</li>
-            </ol>
-        </section>
+<section class="indice">
+    <ol>
+        <li><a href="#contexto">Contexto geral e origem</a></li>
+        <li><a href="#caracteristicas">Características</a></li>
+        <li><a href="#sociedade">Organização social</a></li>
+        <li><a href="#economia">Economia feudal</a></li>
+        <li><a href="#crise">Crise e fim do feudalismo</a></li>
+    </ol>
+</section>
         <hr>
 
         <!--Contexto geral e origem-->
@@ -185,28 +185,32 @@
     </main>
     
        <!-- Rodapé -->
-    <footer>
-        <div class="rodape-conteudo">
-            <div>
-                <h2>Aiedi Hub</h2>
-                <p>Uma espaço para explorar suas ideias e construr o seu próprio olhar.</p>
-            </div>
-            <div class="rodape-links">
-                <h4>EXPLORE</h4>
-                <a href="#">Feudalismo</a>
-                <a href="#">Anarquismo</a>
-                <a href="#">Capitalismo</a>
-                <a href="#">Socialismo</a>
-                <a href="#">Comunismo</a>
-            </div>
+<footer>
+    <div class="rodape-topo">
+        <div class="rodape-info">
+            <a href="../index.html" class="logo">Aiedi <strong>Hub</strong></a>
+            <p>Aprender, questionar e compreender.</p>
         </div>
-        <hr>
 
-          <!-- Parte Inferior do Rodapé -->
-
-    <div class="rodape-inferior">
-        <p class="direitos">© 2026 Aiedi Hub. Um projeto de Autoria Web.</p>
-        <a href="#" class="repositorio">Acessar repositório do projeto ↗</a>
+        <div class="rodape-links">
+            <h3 class="rodape-titulo">EXPLORE</h3>
+            <ul>
+                <li><a href="feudalismo.html">Feudalismo</a></li>
+                <li><a href="anarq.html">Anarquismo</a></li>
+                <li><a href="capitalismo.html">Capitalismo</a></li>
+                <li><a href="socialismo.html">Socialismo</a></li>
+                <li><a href="comun.html">Comunismo</a></li>
+            </ul>
+        </div>
     </div>
+
+    <hr>
+
+    <div class="rodape-base">
+        <p>© 2026 Aiedi Hub. Um projeto de Autoria Web.</p>
+        <a href="#">Acessar repositório ↗</a>
+    </div>
+</footer>
+<script src="../js/script.js"></script>
 </body>
 </html>
