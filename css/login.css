@@ -202,7 +202,7 @@ textarea.invalido {
     border: 2px solid var(--primary);
     border-radius: 8px;
     cursor: pointer;
-
+    transition: background 0.25s, color 0.25s;
 }
 
 .cartao button:hover {
