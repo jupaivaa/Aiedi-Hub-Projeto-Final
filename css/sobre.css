@@ -1,129 +1,37 @@
-/* CONFIGURAÇÕES GERAIS */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
 
-:root {
-    --text: #0a171f;
-    --background: #fff7eb;
-    --primary: #003f47;
-    --secondary: #C9D3BA;
-    --accent: #ffbc75;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: var(--background);
-    color: var(--text);
-    line-height: 1.6;
-
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
-/* CABEÇALHO */
-header {
-    width: 100%;
-    min-height: 65px;
-    background-color: var(--primary);
-    color: white;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 10px 6%;
-}
-
-.logo {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    color: var(--background);
-    letter-spacing: 1px;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--background);
-    font-size: 14px;
-    transition: 0.3s;
-    position: relative;
-}
-
-nav a:hover,
-nav a.ativo {
-    color: var(--accent);
-}
-
-nav a.ativo::after {
-    content: "";
-    position: absolute;
-    bottom: -5px;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background-color: var(--accent);
-}
-
-/* BOTÃO ENTRAR */
-.entrar {
-    text-decoration: none;
-    background-color: var(--background);
-    color: var(--primary);
-
-    padding: 7px 18px;
-    border-radius: 8px;
-
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-.entrar:hover {
-    background-color: var(--accent);
-}
+/* ==========================================
+   PÁGINA SOBRE
+   Estilos específicos da página
+   ========================================== */
 
 /* CONTEÚDO PRINCIPAL */
+
 main {
     width: 100%;
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 55px 30px;
-
-    flex: 1;
+    padding: 2.5rem 1.2rem;
 }
 
 /* SUBTÍTULOS */
+
 .subtitulo {
     display: block;
-    font-size: 11px;
-    letter-spacing: 1.5px;
     color: var(--primary);
-    font-weight: bold;
-    margin-bottom: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
 }
 
 /* INTRODUÇÃO */
+
 .introducao {
-    margin-bottom: 45px;
+    margin-bottom: 2.5rem;
 }
 
 .introducao h1 {
-    font-family: Georgia, serif;
-    font-size: 43px;
-    font-weight: normal;
-    line-height: 1.25;
-    margin-bottom: 20px;
-    color: var(--text);
+    font-size: 2.2rem;
+    margin-bottom: 1.2rem;
 }
 
 .introducao h1 span {
@@ -133,52 +41,50 @@ main {
 }
 
 .introducao p {
-    font-size: 15px;
-    line-height: 1.8;
-    max-width: 750px;
+    max-width: 700px;
+    font-size: 0.95rem;
 }
 
 /* LINHAS DIVISÓRIAS */
-hr {
-    border: none;
+
+main hr {
+    border: 0;
     border-top: 1px solid var(--secondary);
-    margin: 45px 0;
+    margin: 2.5rem 0;
 }
 
 /* SOBRE O PROJETO */
+
 .sobre-projeto {
     display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
     align-items: center;
-    gap: 45px;
 }
 
 .sobre-projeto h2,
 .missao h2,
 .objetivos h2,
 .proposta h2 {
-    font-family: Georgia, serif;
-    font-size: 29px;
-    font-weight: normal;
+    font-size: 1.7rem;
     color: var(--primary);
-    margin-bottom: 18px;
+    margin-bottom: 1rem;
 }
 
 .texto-sobre p,
 .missao p,
 .proposta p {
-    font-size: 14px;
-    line-height: 1.8;
-    margin-bottom: 15px;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
 }
 
 /* IMAGEM ILUSTRATIVA */
-.imagem-projeto {
-    min-height: 280px;
-    padding: 25px;
 
-    background-color: var(--secondary);
-    border-radius: 8px;
+.imagem-projeto {
+    min-height: 200px;
+    padding: 2rem;
+    background: var(--secondary);
+    border-radius: 10px;
 
     display: flex;
     flex-direction: column;
@@ -189,19 +95,18 @@ hr {
 }
 
 .imagem-projeto span {
-    font-family: Georgia, serif;
-    font-size: 35px;
+    font-family: var(--fonte-titulo);
+    font-size: 2.2rem;
     color: var(--primary);
-    letter-spacing: 1px;
 }
 
 .imagem-projeto p {
-    font-size: 13px;
-    color: var(--text);
-    margin-top: 10px;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
 }
 
 /* MISSÃO */
+
 .missao {
     max-width: 750px;
 }
@@ -211,66 +116,63 @@ hr {
 }
 
 /* OBJETIVOS */
+
 .objetivos {
-    margin-top: 55px;
+    margin-top: 3rem;
 }
 
 .cards-objetivos {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-top: 30px;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
 }
 
 .objetivo {
-    background-color: var(--secondary);
-    border-radius: 8px;
-    padding: 25px;
-    transition: 0.3s;
+    background: var(--secondary);
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: transform 0.25s;
 }
 
 .objetivo:hover {
-    transform: translateY(-5px);
+    transform: translateY(-4px);
 }
 
 .objetivo .numero {
-    font-size: 12px;
+    font-size: 0.8rem;
     color: var(--primary);
-    letter-spacing: 2px;
+    font-weight: 700;
 }
 
 .objetivo h3 {
-    font-family: Georgia, serif;
-    font-size: 20px;
-    font-weight: normal;
+    font-size: 1.25rem;
     color: var(--primary);
-    margin: 15px 0;
+    margin: 0.8rem 0;
 }
 
 .objetivo p {
-    font-size: 13px;
-    line-height: 1.7;
+    font-size: 0.85rem;
 }
 
 /* NOSSA PROPOSTA */
+
 .proposta {
     max-width: 800px;
 }
 
 /* CONVITE FINAL */
-.convite {
-    margin-top: 65px;
-    padding: 35px;
 
-    background-color: var(--primary);
-    color: white;
+.convite {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: var(--primary);
+    color: var(--background);
     border-radius: 10px;
 
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 1.5rem;
 }
 
 .convite .subtitulo {
@@ -278,89 +180,86 @@ hr {
 }
 
 .convite h2 {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: normal;
-    margin-bottom: 12px;
+    font-family: var(--fonte-titulo);
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-bottom: 0.8rem;
 }
 
 .convite p {
-    font-size: 14px;
+    font-size: 0.9rem;
     max-width: 500px;
 }
 
 .botoes-convite {
     display: flex;
-    gap: 12px;
     flex-wrap: wrap;
+    gap: 0.8rem;
 }
 
 .botoes-convite a {
+    display: inline-block;
     text-decoration: none;
-    color: var(--primary);
-    background-color: var(--background);
-
-    padding: 11px 15px;
-    border-radius: 6px;
-
-    font-size: 13px;
-    transition: 0.3s;
+    color: var(--text);
+    background: var(--background);
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    transition: background 0.25s, transform 0.25s;
 }
 
 .botoes-convite a:hover {
-    background-color: var(--accent);
+    background: var(--accent);
+    transform: translateY(-2px);
 }
 
 .botoes-convite .botao-secundario {
-    background-color: var(--secondary);
+    background: var(--secondary);
 }
 
-/* RODAPÉ */
-footer {
-    width: 100%;
-    background-color: var(--primary);
-    color: white;
-    padding: 45px 6% 20px;
-    margin-top: auto;
-}
+/* RODAPÉ DA PÁGINA SOBRE */
+/* Mantém as cores definidas no style.css global */
 
 .rodape-conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem 2rem;
+
     display: flex;
-    justify-content: space-between;
-    gap: 30px;
-    padding-bottom: 35px;
+    flex-direction: column;
+    gap: 2rem;
 }
 
 .rodape-conteudo h2 {
-    font-family: Georgia, serif;
-    font-size: 27px;
-    font-weight: normal;
-    margin-bottom: 12px;
+    font-family: var(--fonte-titulo);
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 0.7rem;
 }
 
 .rodape-conteudo p {
-    font-size: 12px;
-    max-width: 250px;
-    color: #eeeeee;
+    font-size: 0.85rem;
+    max-width: 260px;
 }
 
 .rodape-links {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 0.4rem;
 }
 
 .rodape-links h4 {
-    font-size: 12px;
-    font-weight: normal;
-    margin-bottom: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: var(--secondary);
 }
 
 .rodape-links a {
     text-decoration: none;
-    color: white;
-    font-size: 12px;
-    transition: 0.3s;
+    color: var(--background);
+    font-size: 0.85rem;
+    transition: color 0.25s;
 }
 
 .rodape-links a:hover {
@@ -368,102 +267,113 @@ footer {
 }
 
 /* PARTE INFERIOR DO RODAPÉ */
+
 .rodape-inferior {
-    border-top: 1px solid #bbbbbb;
-    padding-top: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.2rem 1rem 0;
+    border-top: 1px solid var(--secondary);
 
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 0.7rem;
 }
 
 .direitos,
 .repositorio {
-    font-size: 11px;
-    color: #eeeeee;
+    font-size: 0.8rem;
 }
 
 .repositorio {
     text-decoration: none;
+    color: var(--background);
+    transition: color 0.25s;
 }
 
 .repositorio:hover {
     color: var(--accent);
 }
 
-/* RESPONSIVIDADE */
-@media (max-width: 650px) {
+/* ==========================================
+   TELAS MÉDIAS
+   ========================================== */
 
-    header {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-        padding: 15px;
-    }
-
-    .logo {
-        width: 100%;
-        text-align: center;
-    }
-
-    nav {
-        gap: 12px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
+@media (min-width: 600px) {
 
     main {
-        padding: 35px 22px;
+        padding: 3.5rem 2rem;
     }
 
     .introducao h1 {
-        font-size: 32px;
+        font-size: 2.7rem;
     }
 
     .sobre-projeto {
-        grid-template-columns: 1fr;
-        gap: 25px;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 2rem;
     }
 
     .imagem-projeto {
-        min-height: 200px;
-    }
-
-    .sobre-projeto h2,
-    .missao h2,
-    .objetivos h2,
-    .proposta h2 {
-        font-size: 25px;
+        min-height: 250px;
     }
 
     .cards-objetivos {
-        grid-template-columns: 1fr;
-        gap: 15px;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .convite {
-        justify-content: center;
-        text-align: center;
-    }
-
-    .botoes-convite {
-        justify-content: center;
-        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
     }
 
     .rodape-conteudo {
-        flex-direction: column;
-        gap: 30px;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0 2rem 2rem;
     }
 
     .rodape-inferior {
-        flex-direction: column;
-        align-items: flex-start;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1.2rem 2rem 0;
     }
+}
+
+/* ==========================================
+   TELAS GRANDES
+   ========================================== */
+
+@media (min-width: 900px) {
+
+    main {
+        padding: 4rem 2rem;
+    }
+
+    .introducao h1 {
+        font-size: 3rem;
+    }
+
+    .sobre-projeto {
+        gap: 3rem;
+    }
+
+    .imagem-projeto {
+        min-height: 280px;
+    }
+
+    .cards-objetivos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .convite {
+        padding: 2.5rem;
+    }
+}
+.menu-toggle {
+    background: transparent;
+    border: 1px solid var(--background);
+    color: var(--text);
+    font-size: 1.5rem;
+    cursor: pointer;
 }

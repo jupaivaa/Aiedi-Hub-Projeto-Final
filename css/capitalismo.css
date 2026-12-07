@@ -412,10 +412,3 @@ footer hr {
         display: flex;
     }
 }
-.menu-toggle {
-    background: transparent;
-    border: 1px solid var(--background);
-    color: var(--text);
-    font-size: 1.5rem;
-    cursor: pointer;
-}

@@ -7,27 +7,60 @@
 
     <title>Sobre - Aiedi Hub</title>
 
+    <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/sobre.css">
 </head>
 
 <body>
 
-    <!-- CABEÇALHO -->
-    <header>
+<header>
 
-        <div class="logo">Aiedi Hub</div>
+    <nav class="navbar">
 
-        <nav>
-            <a href="../index.html">Início</a>
-            <a href="../index.html#explorar">Explorar</a>
-            <a href="quizzes.html">Quizzes</a>
-            <a href="sobre.html" class="ativo">Sobre</a>
-        </nav>
+        <a href="../index.html" class="logo">
+            Aiedi <strong>Hub</strong>
+        </a>
 
-        <a href="#" class="entrar">Entrar ↗</a>
+       <button type="button" class="botao-menu" id="menu-toggle">
+    ☰ Menu
+</button>
 
-    </header>
+        <ul id="nav-lista">
 
+            <li>
+                <a href="../index.html">Início</a>
+            </li>
+
+            <li class="dropdown" id="dropdown">
+
+                <button type="button" class="dropdown-botao" id="dropdown-botao">
+                    Explorar ↓
+                </button>
+
+                <ul class="dropdown-conteudo" id="menu-explorar">
+                    <li><a href="capitalismo.html">Capitalismo</a></li>
+                    <li><a href="socialismo.html">Socialismo</a></li>
+                    <li><a href="comunismo.html">Comunismo</a></li>
+                    <li><a href="anarquismo.html">Anarquismo</a></li>
+                    <li><a href="feudalismo.html">Feudalismo</a></li>
+                </ul>
+
+            </li>
+
+            <li>
+                <a href="quizzes.html">Quizzes</a>
+            </li>
+
+            <li>
+                <a href="sobre.html" class="ativo">Sobre</a>
+            </li>
+
+        </ul>
+
+        <a href="login.html" class="login">Entrar ↗</a>
+
+    </nav>
+</header>
     <!-- CONTEÚDO PRINCIPAL -->
     <main>
 
