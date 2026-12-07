@@ -9,17 +9,37 @@
 </head>
 <body>
     <!-- Cabeçalho -->
-    <header>
-        <div class="logo">Aiedi Hub</div>
+<header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">aiedi <strong>hub</strong></a>
 
-        <nav>
-            <a href="#">Início</a>
-            <a href="#">Explorar</a>
-            <a href="#">Quizzes</a>
-            <a href="#">Sobre</a>
+            <button type="button" class="menu-toggle" id="menu-toggle">
+                ☰ Menu
+            </button>
+
+            <ul id="nav-lista">
+                <li><a href="index.html" aria-current="page">Início</a></li>
+
+                <li class="dropdown" id="dropdown">
+                    <button type="button" class="dropdown-botao" id="dropdown-botao">
+                        Explorar ↓
+                    </button>
+
+                    <ul class="dropdown-conteudo" id="menu-explorar">
+                        <li><a href="capitalismo.html">Capitalismo</a></li>
+                        <li><a href="socialismo.html">Socialismo</a></li>
+                        <li><a href="comunismo.html">Comunismo</a></li>
+                        <li><a href="anarquismo.html">Anarquismo</a></li>
+                        <li><a href="feudalismo.html">Feudalismo</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="quizzes.html">Quizzes</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+
+            <a href="login.html" class="login">Entrar ↗</a>
         </nav>
-
-        <a href="#" class="entrar">Entrar ↗</a>
     </header>
 
 

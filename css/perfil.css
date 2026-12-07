@@ -3,10 +3,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    a:hover {
+}
+
+a:hover {
     color: #ffbc75;
     text-decoration-color: #ffbc75;
-}
 }
 
 body {
@@ -113,8 +114,8 @@ main h2 {
 
 /* Estatísticas */
 .estatisticas {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     margin-top: 30px;
 }
@@ -161,6 +162,27 @@ main h2 {
     border: 1px solid #aaa;
     padding: 12px;
     font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    main {
+        width: 100%;
+    }
+    .estatisticas {
+        grid-template-columns: 1fr;
+    }
+
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
 }
 
 /* Rodapé */
