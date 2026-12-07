@@ -1,4 +1,17 @@
+/* =================================
+   PALETA DE CORES
+================================= */
+
+:root {
+    --text: #0a171f;
+    --background: #fff7eb;
+    --primary: #003f47;
+    --secondary: #C9D3BA;
+    --accent: #ffbc75;
+}
+
 /* CONFIGURAÇÕES GERAIS */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,18 +19,32 @@
     scroll-behavior: smooth;
 }
 
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--background);
     color: var(--text);
     line-height: 1.6;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
-/* CABEÇALHO */
+
+/* =================================
+   CABEÇALHO
+================================= */
+
 header {
     width: 100%;
     min-height: 65px;
-    background-color: #777777;
-    color: white;
+    background-color: var(--background);
+    color: var(--text);
 
     display: flex;
     align-items: center;
@@ -29,7 +56,7 @@ header {
 .logo {
     font-family: Georgia, serif;
     font-size: 25px;
-    color: white;
+    color: var(--primary);
     letter-spacing: 1px;
 }
 
@@ -41,37 +68,49 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: white;
+    color: var(--text);
     font-size: 14px;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: var(--accent);
+    color: var(--primary);
 }
+
 /* BOTÃO ENTRAR */
+
 .entrar {
     text-decoration: none;
-    background-color: var(--background);
-    color: var(--text);
+    background-color: var(--primary);
+    color: white;
+
     padding: 7px 18px;
     border-radius: 8px;
+
     font-size: 14px;
     transition: 0.3s;
 }
 
 .entrar:hover {
     background-color: var(--accent);
+    color: var(--text);
 }
-/* CONTEÚDO PRINCIPAL */
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
 main {
     width: 100%;
     max-width: 900px;
     margin: 0 auto;
     padding: 55px 30px;
+
+    flex: 1;
 }
 
 /* INTRODUÇÃO */
+
 .introducao {
     margin-bottom: 25px;
 }
@@ -80,7 +119,7 @@ main {
     font-size: 36px;
     font-weight: 600;
     margin-bottom: 12px;
-    color: var(--text);
+    color: var(--primary);
 }
 
 .introducao p {
@@ -88,7 +127,9 @@ main {
     line-height: 1.6;
     max-width: 750px;
 }
+
 /* ÍNDICE */
+
 .indice {
     margin: 20px 0;
 }
@@ -110,13 +151,19 @@ main {
 .indice a:hover {
     color: var(--accent);
 }
+
 /* LINHA DIVISÓRIA */
+
 hr {
     border: none;
     border-top: 1px solid var(--secondary);
     margin: 25px 0;
 }
-/* SEÇÕES DE CONTEÚDO */
+
+/* =================================
+   SEÇÕES DE CONTEÚDO
+================================= */
+
 .conteudo {
     margin-top: 55px;
     margin-bottom: 65px;
@@ -126,7 +173,7 @@ hr {
     font-size: 29px;
     font-weight: 500;
     margin-bottom: 15px;
-    color: var(--text);
+    color: var(--primary);
 }
 
 .conteudo h3 {
@@ -142,7 +189,9 @@ hr {
     line-height: 1.7;
     margin-bottom: 12px;
 }
+
 /* CARACTERÍSTICAS */
+
 .exemplos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -152,8 +201,10 @@ hr {
 }
 
 .exemplo {
+    background-color: var(--secondary);
     border-left: 3px solid var(--accent);
-    padding: 10px 12px;
+    padding: 15px;
+    border-radius: 6px;
 }
 
 .exemplo p:first-child {
@@ -165,7 +216,11 @@ hr {
 .exemplo p:last-child {
     font-size: 13px;
 }
-/* IMAGENS E FONTES */
+
+/* =================================
+   IMAGENS E FONTES
+================================= */
+
 .conteudo img {
     display: block;
     width: 100%;
@@ -192,40 +247,48 @@ hr {
     text-align: center;
 }
 
-/* Tabela de Resumo */
+/* =================================
+   TABELA DE RESUMO
+================================= */
+
 .resumo {
-    padding: 40px;
+    width: 100%;
+    padding: 30px 0;
     margin: 30px auto;
 }
 
 .resumo h2 {
     text-align: center;
     margin-bottom: 25px;
+    color: var(--primary);
 }
 
 .resumo table {
     width: 100%;
     border-collapse: collapse;
-    background-color: white;
+    background-color: var(--background);
 }
 
 .resumo th,
 .resumo td {
-    border: 1px solid #ccc;
+    border: 1px solid var(--secondary);
     padding: 15px;
     text-align: left;
 }
 
 .resumo th {
-    background-color: #333;
+    background-color: var(--primary);
     color: white;
 }
 
 .resumo tr:nth-child(even) {
-    background-color: #f2f2f2;
+    background-color: var(--secondary);
 }
 
-/* FINALIZAÇÃO */
+/* =================================
+   FINALIZAÇÃO
+================================= */
+
 .finalizacao {
     margin-top: 120px;
     margin-bottom: 40px;
@@ -236,12 +299,16 @@ hr {
     margin-bottom: 35px;
     font-size: 14px;
 }
+
 /* CONVITE PARA O QUIZ */
+
 .convite {
     max-width: 600px;
     margin: 0 auto;
-    background-color: #dedede;
+
+    background-color: var(--secondary);
     border-radius: 8px;
+
     padding: 25px;
 
     display: flex;
@@ -254,6 +321,7 @@ hr {
 .convite h3 {
     font-size: 21px;
     font-weight: 500;
+    color: var(--primary);
 }
 
 .convite p {
@@ -269,22 +337,37 @@ hr {
 .convite a {
     text-decoration: none;
     color: var(--text);
-    background-color: white;
+    background-color: var(--accent);
+
     padding: 7px 13px;
     border-radius: 5px;
+
     font-size: 15px;
     transition: 0.3s;
 }
 
 .convite a:hover {
-    background-color: var(--accent);
-}
-/* RODAPÉ */
-footer {
-    background-color: #777777;
+    background-color: var(--primary);
     color: white;
-    padding: 45px 6% 20px;
 }
+
+/* =================================
+   RODAPÉ
+================================= */
+
+footer {
+    width: 100%;
+    background-color: var(--primary);
+    color: white;
+
+    padding: 45px 6% 20px;
+
+    margin-top: auto;
+    flex-shrink: 0;
+    display: block;
+}
+
+/* CONTEÚDO DO RODAPÉ */
 
 .rodape-conteudo {
     display: flex;
@@ -298,6 +381,7 @@ footer {
     font-size: 27px;
     font-weight: normal;
     margin-bottom: 12px;
+    color: white;
 }
 
 .rodape-conteudo p {
@@ -316,6 +400,7 @@ footer {
     font-size: 12px;
     font-weight: normal;
     margin-bottom: 8px;
+    color: var(--accent);
 }
 
 .rodape-links a {
@@ -328,9 +413,11 @@ footer {
 .rodape-links a:hover {
     color: var(--accent);
 }
+
 /* PARTE INFERIOR DO RODAPÉ */
+
 .rodape-inferior {
-    border-top: 1px solid #bbbbbb;
+    border-top: 1px solid #8ba4a1;
     padding-top: 20px;
 
     display: flex;
@@ -353,7 +440,11 @@ footer {
 .repositorio:hover {
     color: var(--accent);
 }
-/* RESPONSIVIDADE - CELULARES */
+
+/* =================================
+   RESPONSIVIDADE - CELULARES
+================================= */
+
 @media (max-width: 650px) {
 
     header {
@@ -401,6 +492,15 @@ footer {
 
     .imagem {
         min-height: 180px;
+    }
+
+    .resumo {
+        padding: 20px 0;
+        overflow-x: auto;
+    }
+
+    .resumo table {
+        min-width: 500px;
     }
 
     .convite {
