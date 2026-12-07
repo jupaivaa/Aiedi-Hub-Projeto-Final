@@ -4,23 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quizzes | Aiedi Hub</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/quizzes.css">
+<script src="../js/script.js" defer></script>
+<script src="../js/quizzes.js" defer></script>
 
-    <link rel="stylesheet" href="../css/quizzes.css">
-    <script src="../js/quizzes.js"></script>
 </head>
 <body>
+<header>
+    <nav class="navbar">
 
-    <header class="cabecalho">
-        <a class="logo" href="../index.html">Aiedi Hub</a>
+        <a href="../index.html" class="logo">
+            Aiedi <strong>Hub</strong>
+        </a>
 
-        <nav class="navegacao">
-            <a href="../index.html">Início</a>
-            <a href="explorar.html">Explorar</a>
-            <a class="ativo" href="quizzes.html">Quizzes</a>
-            <a href="sobre.html">Sobre</a>
-        </nav>
-    </header>
+        <button type="button" class="botao-menu" id="menu-toggle">
+            ☰ Menu
+        </button>
 
+        <ul id="nav-lista">
+            <li><a href="../index.html">Início</a></li>
+
+            <li class="dropdown" id="dropdown">
+                <button type="button" class="dropdown-botao" id="dropdown-botao">
+                    Explorar <span class="seta">↓</span>
+                </button>
+
+                <ul class="dropdown-conteudo">
+                    <li><a href="capitalismo.html">Capitalismo</a></li>
+                    <li><a href="socialismo.html">Socialismo</a></li>
+                    <li><a href="comunismo.html">Comunismo</a></li>
+                    <li><a href="anarquismo.html">Anarquismo</a></li>
+                    <li><a href="feudalismo.html">Feudalismo</a></li>
+                </ul>
+            </li>
+
+            <li><a href="quizzes.html" aria-current="page">Quizzes</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+
+        <a href="login.html" class="login">Entrar ↗</a>
+
+    </nav>
+</header>
     <main class="conteudo">
 
         <section class="apresentacao">
@@ -174,10 +200,38 @@
 
     </main>
 
-    <footer class="rodape">
-        <span>Aiedi Hub</span>
-        <p>Aprender, questionar e compreender.</p>
-    </footer>
+ <footer>
+    <div class="rodape-topo">
 
+        <div class="rodape-info">
+            <a href="../index.html" class="logo">Aiedi <strong>Hub</strong></a>
+
+            <p>Aprender, questionar e compreender.</p>
+        </div>
+
+        <div class="rodape-links">
+            <h3 class="rodape-titulo">EXPLORE</h3>
+
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="capitalismo.html">Capitalismo</a></li>
+                <li><a href="socialismo.html">Socialismo</a></li>
+                <li><a href="comunismo.html">Comunismo</a></li>
+                <li><a href="anarquismo.html">Anarquismo</a></li>
+                <li><a href="feudalismo.html">Feudalismo</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="rodape-base">
+        <p>© 2026 Aiedi Hub. Um projeto de Autoria Web.</p>
+        <a href="https://github.com/jupaivaa/Aiedi-Hub-Projeto-Final" target="_blank">
+                Acessar repositório do projeto no GitHub ↗
+            </a>
+    </div>
+</footer>
 </body>
 </html>
