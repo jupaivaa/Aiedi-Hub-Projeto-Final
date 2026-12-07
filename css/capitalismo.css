@@ -3,10 +3,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    a:hover {
+}
+
+a:hover {
     color: #ffbc75;
     text-decoration-color: #ffbc75;
-}
 }
 
 body {
@@ -170,11 +171,10 @@ img {
 /* Exemplos */
 
 .exemplos {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     text-align: center;
     gap: 15px;
-
     margin-top: 20px;
     margin-bottom: 20px;
 }
@@ -232,8 +232,24 @@ img {
     font-size: 14px;
 }
 
-/* Finalização*/
+/* Responsividade */
+@media (max-width: 768px) {
+    main {
+        width: 90%;
+    }
+      .finalizacao {
+        width: 90%;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    .exemplos {
+        grid-template-columns: 1fr;
+    }
+}
 
+/* Finalização*/
 .finalizacao {
     background-color: #d9d9d9;
     border-radius: 6px;
