@@ -1,0 +1,274 @@
+/* ==========================================================
+   AiediHub - página inicial (index.html)
+   Mobile-first: base = celular, @media (min-width) = telas maiores
+   ========================================================== */
+
+.topico {
+    margin: 0 0 0.5rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+}
+.conteudo {
+    background: var(--primary);
+    color: var(--background);
+    display: flex;
+    flex-direction: column; 
+}
+
+.apresentacao {
+    padding: 3rem 1rem 2rem;
+}
+
+.apresentacao h1,
+.apresentacao h2 {
+    font-size: 2.5rem;
+    max-width: 34rem;
+}
+
+.apresentacao h2 {
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+}
+
+.apresentacao p {
+    max-width: 34rem;
+    font-size: 1.15rem;
+    margin: 0 0 2rem;
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.botoes a {
+    flex: 1 1 100%;
+    text-align: center;
+}
+
+.apresentacao .quizbotao {
+    background: transparent;
+    color: var(--background);
+    border: 2px solid var(--background);
+}
+
+.apresentacao .quizbotao:hover {
+    background: var(--background);
+    color: var(--text);
+}
+
+.banner {
+    min-height: 8rem;
+    margin: 0 1rem 2rem;
+    border-radius: 12px;
+    background: linear-gradient(to right, var(--primary), var(--secondary)); /* sem ideia de banner ent vai um fade legal */
+}
+
+.cards {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+}
+
+.cards h2 {
+    font-size: 1.75rem;
+    color: var(--primary);
+    margin-bottom: 2rem;
+}
+
+.topico {
+    color: var(--primary);
+}
+
+.lista-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    background: var(--secondary);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 1.75rem;
+    transition: transform 0.3s, opacity 0.6s;
+}
+
+.card h3 {
+    font-family: var(--fonte-texto);
+    font-size: 1.75rem;
+    font-weight: 500;
+}
+
+.card p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.card a {
+    margin-top: auto;
+    align-self: flex-start;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.card a:hover {
+    color: var(--text);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+
+.card.animavel {
+    opacity: 0;
+    transform: translateY(24px);
+}
+
+.card.animavel.visivel {
+    opacity: 1;
+    transform: none;
+}
+
+.card.animavel.visivel:hover {
+    transform: translateY(-4px);
+}
+
+.secaoquizzes {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem 3rem;
+}
+
+.cardquiz {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 2rem;
+    background: var(--primary);
+    color: var(--background);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.textoquiz h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+.textoquiz p {
+    margin: 0;
+    max-width: 30rem;
+}
+
+.chamaquiz {
+    background: var(--background);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 1.75rem;
+}
+
+.chamaquiz .topico {
+    color: var(--primary);
+    font-size: 0.7rem;
+}
+
+.chamaquiz h3 {
+    font-size: 1.6rem;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.chamaquiz p {
+    margin: 0 0 1.25rem;
+}
+    /*tela grande*/
+@media (min-width: 600px) {
+    .botoes a {
+        flex: 0 0 auto;
+    }
+
+    .lista-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .card:last-child {
+        grid-column: span 2;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .apresentacao,
+    .cards,
+    .secaoquizzes {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .banner {
+        margin-left: 2rem;
+        margin-right: 2rem;
+    }
+
+    .apresentacao h1,
+    .apresentacao h2 {
+        font-size: 4rem;
+    }
+
+    .cards h2 {
+        font-size: 2.25rem;
+    }
+
+    .textoquiz h2 {
+        font-size: 2.5rem;
+    }
+
+    .cardquiz {
+        grid-template-columns: 1.2fr 1fr;
+        padding: 3rem;
+    }
+}
+
+
+@media (min-width: 900px) {
+
+    .conteudo {
+        flex-direction: row;
+        justify-content: center;
+        min-height: 28rem;
+    }
+
+    .apresentacao {
+        flex: 1 1 0;
+        max-width: 600px;
+        padding: 5rem 2rem;
+    }
+
+    .banner {
+        flex: 1 1 0;
+        max-width: 568px;
+        min-height: 0;
+        margin: 2rem 2rem 2rem 0;
+    }
+
+    .lista-cards {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .card {
+        grid-column: span 2;
+    }
+
+    .card-grande {
+        grid-column: span 3;
+        min-height: 13rem;
+    }
+}

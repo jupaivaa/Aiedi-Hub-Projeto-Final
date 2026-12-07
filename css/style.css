@@ -1,10 +1,6 @@
-/* estilo
-   Mobile-first: o CSS base é o do celular; as @media (min-width)
-   acrescentam regras para telas maiores.
-   Cores e fontes vêm só das variáveis de :root. */
+/* estilo global aq */
 
 :root {
-    /* Paleta */
     --text: #0a171f;
     --background: #fff7eb;
     --primary: #003f47;
@@ -42,14 +38,13 @@ a {
     color: inherit;
 }
 
-/* Foco visível para quem navega pelo teclado */
 a:focus,
 button:focus {
     outline: 3px solid var(--accent);
     outline-offset: 3px;
 }
 
-/* Texto só para leitores de tela */
+
 .sobre {
     position: absolute;
     width: 1px;
@@ -58,7 +53,7 @@ button:focus {
     white-space: nowrap;
 }
 
-/* ---------- Logo ---------- */
+
 .logo {
     font-family: var(--fonte-titulo);
     font-size: 1.75rem;
@@ -71,7 +66,7 @@ button:focus {
     font-weight: 700;
 }
 
-/* ---------- Header / Navbar (celular) ---------- */
+
 header {
     position: sticky;
     top: 0;
@@ -95,7 +90,7 @@ header {
 .login { order: 2; margin-left: auto; }
 .menu-toggle { order: 3; }
 
-/* Menu fechado no celular; a classe "aberto" (JS) mostra */
+
 #nav-lista {
     order: 4;
     flex-basis: 100%;
@@ -127,13 +122,13 @@ header {
     border-bottom-color: var(--accent);
 }
 
-/* Página atual */
+
 #nav-lista a[aria-current="page"] {
     font-weight: 700;
     border-bottom-color: var(--primary);
 }
 
-/* Botão do menu (só aparece no celular) */
+
 .menu-toggle {
     background: none;
     border: 2px solid var(--primary);
@@ -145,7 +140,7 @@ header {
     cursor: pointer;
 }
 
-/* Dropdown (celular): escondido; a classe "aberto" mostra */
+
 .dropdown {
     position: relative;
 }
@@ -192,7 +187,7 @@ header {
     background: var(--secondary);
 }
 
-/* Botão Entrar */
+
 .login {
     text-decoration: none;
     background: var(--primary);
