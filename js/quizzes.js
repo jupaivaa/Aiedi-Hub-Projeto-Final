@@ -16,7 +16,6 @@ const quizzes = {
                 ],
                 correta: 2
             },
-
             {
                 pergunta: "2. Qual é uma das principais propostas do anarquismo?",
                 alternativas: [
@@ -27,7 +26,6 @@ const quizzes = {
                 ],
                 correta: 1
             },
-
             {
                 pergunta: "3. Qual pensador foi importante para o desenvolvimento do anarquismo?",
                 alternativas: [
@@ -38,7 +36,6 @@ const quizzes = {
                 ],
                 correta: 2
             },
-
             {
                 pergunta: "4. O que significa autogestão no pensamento anarquista?",
                 alternativas: [
@@ -49,7 +46,6 @@ const quizzes = {
                 ],
                 correta: 0
             },
-
             {
                 pergunta: "5. Qual movimento foi influenciado pelas ideias anarquistas?",
                 alternativas: [
@@ -78,7 +74,6 @@ const quizzes = {
                 ],
                 correta: 2
             },
-
             {
                 pergunta: "2. Quais pensadores foram fundamentais para o desenvolvimento do comunismo?",
                 alternativas: [
@@ -89,7 +84,6 @@ const quizzes = {
                 ],
                 correta: 1
             },
-
             {
                 pergunta: "3. Qual obra foi publicada por Marx e Engels em 1848?",
                 alternativas: [
@@ -100,7 +94,6 @@ const quizzes = {
                 ],
                 correta: 2
             },
-
             {
                 pergunta: "4. O que o comunismo defende em relação aos meios de produção?",
                 alternativas: [
@@ -111,7 +104,6 @@ const quizzes = {
                 ],
                 correta: 0
             },
-
             {
                 pergunta: "5. Qual é um dos principais objetivos do comunismo?",
                 alternativas: [
@@ -164,6 +156,8 @@ function abrirQuiz(tema) {
     tituloQuiz.textContent = quiz.titulo;
     descricaoQuiz.textContent = quiz.descricao;
 
+    // LIMPAR QUESTÕES ANTERIORES
+    formulario.reset();
     questoesContainer.innerHTML = "";
 
     resultado.hidden = true;
@@ -214,13 +208,16 @@ function abrirQuiz(tema) {
         behavior: "smooth",
         block: "start"
     });
+
 }
 
 
 // ATUALIZAR A BARRA DE PROGRESSO
 function atualizarProgresso() {
 
-    const total = 5;
+    if (!temaAtual) return;
+
+    const total = quizzes[temaAtual].questoes.length;
 
     const respondidas = document.querySelectorAll(
         "#questoes input:checked"
@@ -231,6 +228,7 @@ function atualizarProgresso() {
 
     barraPreenchida.style.width =
         (respondidas / total * 100) + "%";
+
 }
 
 
@@ -271,26 +269,28 @@ formulario.addEventListener("submit", function(event) {
 
     quiz.questoes.forEach((questao, indice) => {
 
-        const resposta = document.querySelector(
+        const resposta = formulario.querySelector(
             'input[name="questao' + indice + '"]:checked'
         );
 
-        if (Number(resposta.value) === questao.correta) {
+        if (resposta && Number(resposta.value) === questao.correta) {
             acertos++;
         }
 
     });
 
+    const total = quiz.questoes.length;
+
     // EXIBIR RESULTADO
     pontuacao.textContent =
-        "Você acertou " + acertos + " de 5 questões!";
+        "Você acertou " + acertos + " de " + total + " questões!";
 
-    if (acertos === 5) {
+    if (acertos === total) {
 
         mensagem.textContent =
             "Excelente! Você acertou todas as questões!";
 
-    } else if (acertos >= 3) {
+    } else if (acertos >= Math.ceil(total / 2)) {
 
         mensagem.textContent =
             "Muito bem! Você demonstrou que compreendeu boa parte do conteúdo.";
@@ -333,7 +333,8 @@ function escolherOutro() {
 
     temaAtual = null;
 
-    atualizarProgresso();
+    barraPreenchida.style.width = "0%";
+    contador.textContent = "0 de 5 questões";
 
     document.querySelector(".escolha").scrollIntoView({
         behavior: "smooth",
@@ -342,5 +343,7 @@ function escolherOutro() {
 
 }
 
+
+// EVENTOS DOS BOTÕES
 voltar.addEventListener("click", escolherOutro);
 novoQuiz.addEventListener("click", escolherOutro);
