@@ -182,12 +182,12 @@ header {
     background: var(--secondary);
 }
 
-/* Botão Entrar */
+
 .login {
     text-decoration: none;
     background: var(--primary);
     color: var(--background);
-    padding: 0.5rem 1.1rem;
+    padding: 0.5rem 1.1rem;     /*sim, isso aq tudo é pro botão de entrar*/
     border-radius: 8px;
     font-weight: 500;
     transition: background 0.25s, color 0.25s;
@@ -198,7 +198,7 @@ header {
     color: var(--text);
 }
 
-/* ---------- Botões ---------- */
+
 .explorebotao,
 .quizbotao {
     display: inline-block;
@@ -224,7 +224,7 @@ header {
     transform: translateY(-2px);
 }
 
-/* ---------- Rodapé (celular: tudo em coluna) ---------- */
+/* aq o rodapé fica todo em coluna */
 footer {
     background: var(--text);
     color: var(--background);
@@ -300,11 +300,8 @@ footer hr {
     margin: 0;
 }
 
-/* ==========================================================
-   Telas maiores
-   ========================================================== */
 
-/* A partir de 600px: rodapé em linha */
+/* A partir de 600px o rodapé é em linh */
 @media (min-width: 600px) {
     .rodape-topo {
         flex-direction: row;
@@ -330,8 +327,8 @@ footer hr {
         padding: 0.9rem 2rem;
     }
 
-    /* desfaz a ordem do celular: logo | menu | entrar */
-    .logo, #nav-lista, .login { order: 0; margin-left: 0; }
+
+    .logo, #nav-lista, .login { order: 0; margin-left: 0; }     /* aq tira o menu pro celular*/
     .login { justify-self: end; }
     .botao-menu { display: none; }
 
@@ -343,10 +340,10 @@ footer hr {
         padding: 0;
     }
 
-    /* Dropdown flutua sobre a página (position: absolute) */
+
     .dropdown-conteudo {
         position: absolute;
-        top: 100%;
+        top: 100%;          /* aq faz o dropdown ficar flutuando sobre o conteúdo da página */
         left: 0;
         min-width: 12rem;
         margin: 0.5rem 0 0;
@@ -358,7 +355,6 @@ footer hr {
     }
 }
 
-/* Página atual dentro do dropdown (aria-current="page") */
 #nav-lista .dropdown-conteudo a[aria-current="page"] {
     font-weight: 700;
     border-bottom: 0;
