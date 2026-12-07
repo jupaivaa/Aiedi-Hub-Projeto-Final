@@ -1,242 +1,426 @@
-/* ==========================================================
-   AiediHub - páginas de conteúdo (capitalismo, socialismo...)
-   Mobile-first: base = celular, @media (min-width) = telas maiores
-   ========================================================== */
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-/* Coluna de leitura centralizada */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+/* CABEÇALHO */
+header {
+    width: 100%;
+    min-height: 65px;
+    background-color: #777777;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 6%;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: white;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+/* BOTÃO ENTRAR */
+.entrar {
+    text-decoration: none;
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 7px 18px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.entrar:hover {
+    background-color: var(--accent);
+}
+/* CONTEÚDO PRINCIPAL */
 main {
-    max-width: 48rem;
+    width: 100%;
+    max-width: 900px;
     margin: 0 auto;
-    padding: 2rem 1rem 3rem;
+    padding: 55px 30px;
 }
 
-main h1 {
-    font-size: 2.5rem;
-    color: var(--primary);
-    margin-bottom: 1rem;
+/* INTRODUÇÃO */
+.introducao {
+    margin-bottom: 25px;
 }
 
-main h2 {
-    font-size: 1.75rem;
-    color: var(--primary);
-    margin-bottom: 1rem;
-}
-
-main h3 {
-    font-size: 1.4rem;
-    color: var(--primary);
-    margin: 1.5rem 0 0.5rem;
-}
-
-main p {
-    margin: 0 0 1rem;
-}
-
-main hr {
-    border: 0;
-    border-top: 1px solid var(--secondary);
-    margin: 2rem 0;
-}
-
-main a {
-    color: var(--primary);
-}
-
-main a:hover {
+.introducao h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 12px;
     color: var(--text);
 }
 
-/* ---------- Índice ---------- */
-.indice-titulo {
-    font-weight: 700;
-    margin: 1.5rem 0 0.5rem;
+.introducao p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 750px;
+}
+/* ÍNDICE */
+.indice {
+    margin: 20px 0;
 }
 
 .indice ol {
-    margin: 0;
-    padding-left: 1.5rem;
+    padding-left: 20px;
 }
 
 .indice li {
-    margin-bottom: 0.25rem;
+    padding-left: 3px;
+    font-size: 16px;
 }
 
-/* ---------- Seções de conteúdo ---------- */
+.indice a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.indice a:hover {
+    color: var(--accent);
+}
+/* LINHA DIVISÓRIA */
+hr {
+    border: none;
+    border-top: 1px solid var(--secondary);
+    margin: 25px 0;
+}
+/* SEÇÕES DE CONTEÚDO */
 .conteudo {
-    margin-bottom: 3rem;
+    margin-top: 55px;
+    margin-bottom: 65px;
 }
 
+.conteudo h2 {
+    font-size: 29px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.conteudo h3 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-top: 30px;
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+.conteudo p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+/* CARACTERÍSTICAS */
+.exemplos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+.exemplo {
+    border-left: 3px solid var(--accent);
+    padding: 10px 12px;
+}
+
+.exemplo p:first-child {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 15px;
+}
+
+.exemplo p:last-child {
+    font-size: 13px;
+}
+/* IMAGENS E FONTES */
 .conteudo img {
     display: block;
     width: 100%;
-    margin-top: 1.5rem;
-    border-radius: 12px;
+    max-width: 650px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 3px;
 }
 
-.fonte {
-    margin-top: 0.5rem;
-    font-size: 0.85rem;
+.imagem {
+    width: 100%;
+    max-width: 650px;
+    min-height: 250px;
+    margin: 30px auto;
+
+    background-color: var(--secondary);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--text);
+    font-size: 13px;
+    text-align: center;
+}
+/* FINALIZAÇÃO */
+.finalizacao {
+    margin-top: 120px;
+    margin-bottom: 40px;
 }
 
-/* ---------- Características (lista de descrição) ---------- */
-.caracteristicas {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    margin: 1.5rem 0 0;
+.finalizacao > p {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 14px;
 }
 
-.caracteristicas div {
-    background: var(--secondary);
-    border-radius: 12px;
-    padding: 1.25rem;
+/* Tabela de Resumo */
+.resumo {
+    padding: 40px;
+    margin: 30px auto;
 }
 
-.caracteristicas dt {
-    font-weight: 700;
-    color: var(--primary);
-    margin-bottom: 0.5rem;
+.resumo h2 {
+    text-align: center;
+    margin-bottom: 25px;
 }
 
-.caracteristicas dd {
-    margin: 0;
-    font-size: 0.95rem;
-}
-
-/* ---------- Tabela ---------- */
-.tabela {
+.resumo table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 1rem;
+    background-color: white;
 }
 
-.tabela caption {
-    text-align: left;
-    font-weight: 700;
-    color: var(--primary);
-    margin-bottom: 0.5rem;
-}
-
-.tabela th,
-.tabela td {
-    border: 1px solid var(--secondary);
-    padding: 0.75rem;
+.resumo th,
+.resumo td {
+    border: 1px solid #ccc;
+    padding: 15px;
     text-align: left;
 }
 
-.tabela thead th {
-    background: var(--primary);
-    color: var(--background);
+.resumo th {
+    background-color: #333;
+    color: white;
 }
 
-.tabela tbody th {
-    background: var(--secondary);
-    width: 35%;
+.resumo tr:nth-child(even) {
+    background-color: #f2f2f2;
 }
 
-/* ---------- Galeria de imagens (grid) ---------- */
-.galeria {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
-}
-
-.galeria img {
-    margin-top: 0;
-    transition: transform 0.3s;
-}
-
-.galeria img:hover {
-    transform: scale(1.03);
-}
-
-/* ---------- Finalização ---------- */
+/* CONVITE PARA O QUIZ */
 .convite {
+    max-width: 600px;
+    margin: 0 auto;
+
+    background-color: #dedede;
+    border-radius: 8px;
+
+    padding: 25px;
+
     display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    background: var(--secondary);
-    border-radius: 12px;
-    padding: 1.75rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
-.convite h2 {
-    font-size: 1.5rem;
-    margin-bottom: 0.5rem;
+.convite h3 {
+    font-size: 21px;
+    font-weight: 500;
 }
 
 .convite p {
-    margin: 0;
+    font-size: 16px;
 }
 
-.convite-acoes {
+.convite > p {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: var(--primary);
+}
+
+.convite a {
+    text-decoration: none;
+    color: var(--text);
+    background-color: white;
+
+    padding: 7px 13px;
+    border-radius: 5px;
+
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.convite a:hover {
+    background-color: var(--accent);
+}
+/* RODAPÉ */
+footer {
+    background-color: #777777;
+    color: white;
+    padding: 45px 6% 20px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.rodape-conteudo h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.rodape-conteudo p {
+    font-size: 12px;
+    max-width: 250px;
+    color: #eeeeee;
+}
+
+.rodape-links {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
+    gap: 5px;
 }
 
-.logo-finalizacao {
-    font-family: var(--fonte-titulo);
-    font-size: 1.5rem;
+.rodape-links h4 {
+    font-size: 12px;
+    font-weight: normal;
+    margin-bottom: 8px;
 }
 
-.logo-finalizacao strong {
-    font-family: var(--fonte-texto);
-}
-
-.convite-acoes a {
-    background: var(--background);
-    color: var(--text);
+.rodape-links a {
     text-decoration: none;
-    font-weight: 500;
-    padding: 0.5rem 1.1rem;
-    border-radius: 8px;
-    transition: background 0.25s;
+    color: white;
+    font-size: 12px;
+    transition: 0.3s;
 }
 
-.convite-acoes a:hover {
-    background: var(--accent);
-    color: var(--text);
+.rodape-links a:hover {
+    color: var(--accent);
+}
+/* PARTE INFERIOR DO RODAPÉ */
+.rodape-inferior {
+    border-top: 1px solid #bbbbbb;
+    padding-top: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
-/* ==========================================================
-   Telas maiores
-   ========================================================== */
+.direitos,
+.repositorio {
+    font-size: 11px;
+    color: #eeeeee;
+}
 
-@media (min-width: 600px) {
-    .caracteristicas {
-        grid-template-columns: repeat(3, 1fr);
+.repositorio {
+    text-decoration: none;
+}
+
+.repositorio:hover {
+    color: var(--accent);
+}
+/* RESPONSIVIDADE - CELULARES */
+@media (max-width: 650px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px;
     }
 
-    .galeria {
-        grid-template-columns: 1fr 1fr;
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    main {
+        padding: 35px 22px;
+    }
+
+    .introducao h1 {
+        font-size: 29px;
+    }
+
+    .conteudo h2 {
+        font-size: 25px;
+    }
+
+    .conteudo h3 {
+        font-size: 20px;
+    }
+
+    .exemplos {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .imagem {
+        min-height: 180px;
     }
 
     .convite {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
-}
-
-@media (min-width: 768px) {
-    main {
-        padding: 3rem 2rem 4rem;
+        justify-content: center;
+        text-align: center;
     }
 
-    main h1 {
-        font-size: 3.5rem;
+    .rodape-conteudo {
+        flex-direction: column;
+        gap: 30px;
     }
 
-    main h2 {
-        font-size: 2.25rem;
-    }
-}
-
-/* Notebook: galeria 3 colunas x 2 linhas */
-@media (min-width: 900px) {
-    .galeria {
-        grid-template-columns: repeat(3, 1fr);
+    .rodape-inferior {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
