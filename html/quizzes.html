@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quizzes - Aiedi Hub</title>
+
+    <link rel="stylesheet" href="../css/quizzes.css">
+    <script src="../js/quizzes.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">Aiedi Hub</div>
+
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="../index.html#explorar">Explorar</a>
+            <a href="quizzes.html" class="ativo">Quizzes</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+
+        <a href="#" class="entrar">Entrar ↗</a>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- INTRODUÇÃO -->
+        <section class="introducao">
+            <span class="subtitulo">APRENDA E TESTE SEUS CONHECIMENTOS</span>
+
+            <h1>Aprenda. Questione.<br>
+                <span>Teste o que ficou.</span>
+            </h1>
+
+            <p>
+                Descubra o que você já sabe sobre diferentes ideias,
+                movimentos e sistemas políticos e econômicos.
+                Escolha um conteúdo e comece a testar seus conhecimentos!
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- ESCOLHA DOS QUIZZES -->
+        <section class="escolha">
+            <span class="subtitulo">ESCOLHA SEU PONTO DE PARTIDA</span>
+
+            <h2>Sobre qual assunto você quer aprender?</h2>
+
+            <p class="descricao">
+                Selecione um dos conteúdos abaixo para iniciar seu quiz.
+                Cada atividade possui cinco questões.
+            </p>
+
+            <div class="cards">
+
+                <!-- ANARQUISMO -->
+                <button class="card" type="button"
+                    data-tema="anarquismo">
+
+                    <span class="numero">01</span>
+                    <h3>Anarquismo</h3>
+
+                    <p>
+                        Teste seus conhecimentos sobre liberdade,
+                        autogestão e organização social.
+                    </p>
+
+                    <span class="saiba">Começar quiz ↗</span>
+                </button>
+
+                <!-- COMUNISMO -->
+                <button class="card" type="button"
+                    data-tema="comunismo">
+
+                    <span class="numero">02</span>
+                    <h3>Comunismo</h3>
+
+                    <p>
+                        Explore questões sobre igualdade,
+                        propriedade coletiva e sociedade sem classes.
+                    </p>
+
+                    <span class="saiba">Começar quiz ↗</span>
+                </button>
+
+                <!-- SOCIALISMO -->
+                <div class="card indisponivel">
+                    <span class="numero">03</span>
+                    <h3>Socialismo</h3>
+
+                    <p>
+                        Em breve você poderá testar seus conhecimentos
+                        sobre o pensamento socialista.
+                    </p>
+
+                    <span class="saiba">Em breve</span>
+                </div>
+
+                <!-- CAPITALISMO -->
+                <div class="card indisponivel">
+                    <span class="numero">04</span>
+                    <h3>Capitalismo</h3>
+
+                    <p>
+                        Em breve você poderá testar seus conhecimentos
+                        sobre o sistema capitalista.
+                    </p>
+
+                    <span class="saiba">Em breve</span>
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- ÁREA DAS QUESTÕES -->
+        <section class="area-quiz" id="area-quiz" hidden>
+
+            <span class="subtitulo">HORA DE COLOCAR EM PRÁTICA</span>
+
+            <h2 id="titulo-quiz">Quiz</h2>
+
+            <p class="descricao" id="descricao-quiz">
+                Responda às cinco questões abaixo.
+            </p>
+
+            <div class="progresso">
+                <div class="progresso-texto">
+                    <span>Seu progresso</span>
+                    <span id="contador">0 de 5 questões</span>
+                </div>
+
+                <div class="barra">
+                    <div class="barra-preenchida" id="barra-preenchida"></div>
+                </div>
+            </div>
+
+            <form id="form-quiz">
+
+                <div id="questoes"></div>
+
+                <div class="acoes-quiz">
+                    <button type="submit" class="botao-principal">
+                        Finalizar quiz ↗
+                    </button>
+
+                    <button type="button" class="botao-secundario"
+                        id="voltar">
+                        Escolher outro conteúdo
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- RESULTADO -->
+            <div class="resultado" id="resultado" hidden>
+                <span class="subtitulo">QUIZ FINALIZADO</span>
+
+                <h2>Seu resultado</h2>
+
+                <p id="pontuacao"></p>
+                <p id="mensagem"></p>
+
+                <button type="button" class="botao-principal"
+                    id="refazer">
+                    Refazer quiz ↗
+                </button>
+
+                <button type="button" class="botao-secundario"
+                    id="novo-quiz">
+                    Escolher outro conteúdo
+                </button>
+            </div>
+
+        </section>
+
+        <!-- CONVITE FINAL -->
+        <section class="convite">
+            <div>
+                <span class="subtitulo">CONTINUE EXPLORANDO</span>
+
+                <h2>O conhecimento não termina aqui.</h2>
+
+                <p>
+                    Explore novos conteúdos e descubra diferentes
+                    perspectivas sobre o mundo.
+                </p>
+            </div>
+
+            <a href="../index.html">Explorar conteúdos ↗</a>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-marca">
+                <h2>Aiedi Hub</h2>
+
+                <p>
+                    Um espaço para explorar suas ideias e construir
+                    seu próprio olhar.
+                </p>
+            </div>
+
+            <div class="rodape-links">
+                <h4>EXPLORE</h4>
+
+                <a href="../index.html">Início</a>
+                <a href="anarquismo.html">Anarquismo</a>
+                <a href="comunismo.html">Comunismo</a>
+                <a href="#">Capitalismo</a>
+                <a href="#">Socialismo</a>
+            </div>
+
+        </div>
+
+        <div class="rodape-inferior">
+
+            <p class="direitos">
+                © 2026 Aiedi Hub. Um projeto de Autoria Web.
+            </p>
+
+            <a href="#" class="repositorio">
+                Acessar repositório do projeto ↗
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
